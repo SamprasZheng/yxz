@@ -57,7 +57,30 @@ The read: after Q2's slight QoQ dip (NT$902 M vs Q1's NT$1.02 B record), the mon
 | FY2026 EPS forecast (法人, 華南) | **NT$16.01** | setn/Yahoo |
 | H2-2026 LEO-revenue guide | **≥ +20% H/H**; Q4 to be the full-year operating peak; H2 gross-margin target **up to 60%** | [cnYES / management, Aug-2026](https://news.cnyes.com/news/id/6562930) |
 
-The read: the Q3 close converts the mid-year "self-reported record half" into an audited-trajectory **record quarter** — 9M EPS NT$11.81 is **~1.5× the entire FY2025 EPS (NT$7.83)**, the step-change the Aug monthly cadence (Aug +93% YoY) signalled. Combined with the H2 gross-margin target of **up to 60%** (from H1's ≈56.9%), UMT is the single sharpest counter in the cluster to the "LEO upstream margins compress" risk ([[synthesis/leo-taiwan-odc-gap]] falsifier #5): both revenue *and* margin are still climbing three-quarters into 2026. *(Sept + Oct 2026 single-month prints could not be pinned this pass — the Taiwan monthly-revenue outlets that carry 3491's month figures, Yahoo-TW stock and Goodinfo, were egress-blocked in this environment; the Q3 cumulative EPS above is the canonical Q3-close figure instead, corroborated across setn/uAnalyze summaries of the Q3 self-report.)*
+The read: the Q3 close converts the mid-year "self-reported record half" into an audited-trajectory **record quarter** — 9M EPS NT$11.81 is **~1.5× the entire FY2025 EPS (NT$7.83)**, the step-change the Aug monthly cadence (Aug +93% YoY) signalled. *(Sept + Oct 2026 single-month prints could not be pinned this pass — the Taiwan monthly-revenue outlets that carry 3491's month figures, Yahoo-TW stock and Goodinfo, were egress-blocked in this environment; **now resolved in the section below, 2026-11-30**.)* **⚠️ The "both revenue *and* margin still climbing" read above is tempered by the now-visible Q3 single-quarter detail (next section): Q3 gross margin actually stepped *down* QoQ to 49.93% on the V3 platform-transition air-pocket, and Goldman Sachs trimmed 2026–2028 estimates for that transition-timing reason — so the sharper framing is "margin still high and YoY-up, but the H2 60% target did not show in Q3; the bull case now rests on a guided Q4 snap-back."**
+
+## Sep/Oct-2026 monthly prints now pinned + the V3-transition air-pocket (verified 2026-11-30)
+
+The two previously-egress-blocked single-month cells are now resolved from an unblocked env, and they carry a genuinely new nuance the prior pass could not see — the monthly cadence is **decelerating YoY** through the Starlink-V3 platform changeover, Q3 gross margin **stepped down QoQ**, and Goldman Sachs **cut** its 2026–2028 estimates on the transition timing:
+
+| Metric | Value | Source |
+|---|---|---|
+| Sep-2026 revenue | **NT$292 M** (NT$2.92 億), **−9.22% MoM / +52.49% YoY** | [uAnalyze 前9月營收](https://uanalyze.com.tw/articles/2035756802) |
+| Oct-2026 revenue | **NT$275 M** (NT$2.75 億), **−5.81% MoM / +20.05% YoY** | [winvest 營收快訊](https://winvest.tw/en/News/Detail/97523) |
+| 9M-2026 cumulative revenue | **NT$2.765 B** (NT$27.65 億), **+70.93% YoY** | uAnalyze |
+| 10M-2026 cumulative revenue | **NT$3.040 B** (NT$30.40 億), **+64.62% YoY** | winvest |
+| **Q3-2026 single-quarter gross margin** | **49.93%** — **−5.67 pt QoQ** (from Q2's 55.6%) / **+2.62 pt YoY** | [uAnalyze 前3季自結](https://uanalyze.com.tw/articles/3320057946) |
+| Q3-2026 single-quarter revenue / net profit | NT$842 M / **NT$272 M** | uAnalyze |
+| 9M-2026 net profit / EPS | **NT$832 M, +174% YoY / EPS NT$11.74** (uAnalyze; NT$11.81 per setn — both 自結) | uAnalyze / setn |
+| Key-customer certification | **重點客戶新一代產品認證進展順利** (key customer's next-gen product certification progressing well) — tracks the Starlink-V3 platform transition | uAnalyze |
+
+**The V3 double-edge (加深探究, cross-cluster):** the *same* Starlink-V3 generational changeover that ≈doubles [[entities/huatong-pcb|Compeq's]] PCB dollar-content per satellite created a short-term **revenue/margin air-pocket for UMT** — the YoY monthly cadence cooled sharply (Aug +93% → **Sep +52% → Oct +20%**) and Q3 GM fell −5.67 pt QoQ as the prior-gen platform wound down before V3 volume ramped. This is the passive-RF-tier view of the same "LEO satellite products resuming after the V3 generational changeover / prior material-lead-time constraint eased" that Compeq reported — one node sees the content-uplift first (boards), the other sees the transition-gap first (precision passives).
+
+**Goldman Sachs estimate cut + triple-site expansion (向外抓取, new 2026-11):**
+- **Goldman Sachs trimmed UMT's 2026–2028 earnings estimates**, citing the **longer-than-expected next-gen LEO-platform (V3) transition** — the sell-side counter-signal the corpus had not recorded. GS nonetheless models LEO as **59% (2025) → 80% (2026) → 91% (2027)** of revenue and forecasts a sharp **Q4-2026 snap-back to ≈NT$1.531 B (+82% QoQ / +83% YoY)** as V3 ramps — consistent with management's "Q4 = full-year operating peak" guide. ([udn 2026](https://udn.com/news/story/7254/9132954))
+- **Triple-site capacity expansion from Q4-2026:** UMT is expanding **Taiwan + Vietnam + US** production simultaneously to meet LEO orders — in Vietnam it bought land beside its existing rented plant (new fab usable ~end-2027) and is renting an adjacent building for an interim new line; it also bought several ready-made plants in Taiwan. (法人/華南投顧 via [udn 擴廠](https://udn.com/news/story/7254/9132744); exact capex/floorspace not in a formal company filing — directional.)
+
+**Net read on falsifier #5 ([[synthesis/leo-taiwan-odc-gap]]):** still **un-triggered** — the Q3 GM dip is attributed to a *platform-transition air-pocket*, not operator dual-sourcing/price compression, GM is still ~50% (+2.62 pt YoY), and both management and GS model a steep Q4 recovery plus a triple-site expansion. But the 2026-11-08 framing of UMT as "the single sharpest counter, both revenue and margin still climbing" was **too strong**; the honest 2026-11-30 read is "high and YoY-up, but Q3 printed a V3-transition margin dip and the Street cut estimates on transition timing — the thesis now leans on the guided Q4 snap-back landing."
 
 ## LEO satellite positioning
 
