@@ -113,7 +113,6 @@ _No KOL entries are configured in `.claude/skills/kol-tracker/kol-list.yaml`. Th
 
 ## Cross-links
 
-- [[entities/anthropic]] — Fable/Mythos models, Opus 5.5, GSA deal, federal ruling
 - [[entities/nvidia]] — Nemotron 3.5 Super VL (Oct 2026); Nemotron ladder complete
 - [[entities/peter-steinberger]] — Now leads personal agents at OpenAI (Feb 2026)
 - [[entities/polkasharks]] — No new content this sweep; monitor vocus.cc directly
