@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-04
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-04T11:08:27.971Z
+
+Key web signals:
+- [Cisco partners with Thales to extend secure AI infrastructure into orbit - SatellitePro ME](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWRDcUU2WDdTZEFkdUVGUEZ3Smg3NTJNY1hSX3U4RFJWSDNrU2t6dUxPZFJwbEVRMG9uRVdfejgtb1hXY19iN3ZTSlIyenRibTE3bjF2a2xlTmF1ZVpwTmkxN3lfWTVRT1c4RW5WbFg1Vm5sZzM4ZkdGa2xVODBXZHdsbUYtU2Y5UVNIeHphUFVYUlhUSl9MbHQzNjFMSTE4YzlYd0M5emM?oc=5)
+- [NVIDIA introduces Space Computing for orbital data centers - Engineering.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWVOU05ZTl9XTk9TNW5vbnB2bGw3MXk0dW9sekZkSHNsdEJLSXJUMFMwQy01dDlCQVBodnpoQWRuZDJ0ckRVdmFHdjI5MWVTY0I3WFl5ZUZCdzhHVEVVLVJzQ1VXMk9xVGRJVU9Oa2VkbzA4eGhBQWFpOXpVNnZiZndJVEltT2s4NWw0S29DeEc?oc=5)
+- [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents - NVIDIA Developer](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFhwM3A4YlFCZ2c4RzhFRlBOenMxWmtlLTVVc0RlMHpvNXRwdTBSLUs5VlJIYWpTdll3ZWZjRjFpWlFGcFh3b2lUUjNERDFzRzNINmozdWMxY1l4TVdUYnUzZm9hOTJIMTJoX2tDWHVjUEFCQVlvek04aEJtVU9tR2VjZDJqLVlEd09FbTRmc3dyRkU1TzFmaHRqVjFnREFHUDVzNmk4UHN6cjJmb2JZX3BkcnJ0RF9RdnlZWkEwVi1YVU1HU1E?oc=5)
+- [10 Tech Trends That Will Impact the Space and Satellite Industry in 2027 - Via Satellite](https://news.google.com/rss/articles/CBMixAFBVV95cUxOYlA5VGNMLWZJd05kcG5VbWZzdVhubVN1S01GdVpscW14YW1WTXdtaDlXVXljd19TWVg5TGx4SndweUVGcE1vNFc4TmNGV1NIbGM1dm5IY1Uza3pZcnI4eDc4SEIzNmEyNFVkcTRRajVBeEJWMXZjUkZoYzZsbzlLMTVWQnVvY3pkRjV2SUJBVzJiY2JxS3VrWWxCVE15V3FQQVVCdTJlRmlIQl9EYm43M3ljOWpjaE40Q3dpbWpXV2pNZGdm?oc=5)
+- [Cisco to bring networking and security to orbital infra with Thales Alenia - SDxCentral](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZW1IdE5tY0NKWmgwNXlqREFocFhCTzRDc1dCa3BKZ3dEb205bUhKUHA0SzU3b0JFZGd6N1JfemEzVUNOWFh1SDg4OTBnN3U0WWV5bXl6LW9uNnVJVExUYnFVX290TFdHR3pvNmVsNXhiem5YeXE3czlBM2RvcEF4UXdWVEFjUkFULXdEMFJnb1p6SlZfS3NaNHJPSHRCM0Z5ZEd1cFZYaXV0SlE?oc=5)
+- [NVIDIA expands AI computing into orbit with Kyber Galaxy and GeoNeMo - Beinsure](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE16RmlHa0ZKOHlBYVVpSnJ3SlhEX1ZwYXBLLVNyZThDX0JaaHhFVkZRZTZjUGtVMHhkMlJhMmtRMnVWZXlnYU85dkp6VWlIVGdBa0xETzVPbENldGd5U29LN3hGQVMxTTgwQUNHdWxTcmdVV2psWG9uZ21VS3ItejlMRnRFVUI2QnBtWUV6cTZ2bm5CUW9RZFFubw?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-03
 
 - Market/Sentiment stance: **neutral** (score 0)
@@ -241,26 +262,5 @@ Data quality notes:
 - Web signals fetch failed: HTTP 503 Service Unavailable
 - Social-search fetch failed: fetch failed
 - No web news signals, fallback to empty set.
-- No social-search signals, fallback to empty set.
-
-### 2026-11-22
-
-- Market/Sentiment stance: **neutral** (score 1)
-- Web signals collected: 10
-- Social-search signals collected: 0
-- Updated at: 2026-11-22T02:26:04.340Z
-
-Key web signals:
-- [When satellites become AI agents, space data centers become the next AI frontier - CIO](https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2VSekJYdFNTYy1id2l6N25oX19BQ0ZkdDducXl2VFJlRmtkYWNFVTRhLXRlNzZpaWR0MjJJb1Qwd1BGNFZLR3ViWVZVSThCUjdLaDRneTg3TXRGVXJOYl9mQU05Y1dFY3EtTy1Kdmp3ZWJzWWwyWE4wZ2RNM3dwQnljMkpubWZDZkJtWlpiTktRZmUtYUV2ZHlIdmVYUU8wREJ2TmxWZHdfSUcyTkNIS2ZveUNWTjk2b2JHMA?oc=5)
-- [Are Orbital Data Centers the Next Frontier of AI Infrastructure? - Via Satellite](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdndDNk5CWFRGaV8wcWFoQkFLVzU0WUdoa1NRaHpPMlRGVGZQVFc1aklYTlF1RWFIMDRLbXF0N2ZaelhQbGxfNHVCWm8yTEpYUDVSelB3VWFqZklwMDdSMWpnc1NMeXhGYmcxNUgta3VMWllITkZLSU1iMVgyOVpXN3k5Ulg0Qm1yeEsxbldVSVFScENxa2dYUXA0aTdueXBnal9rclRaY0VPMlBOaXNfbkZScXRNRTFo?oc=5)
-- [Orbital data centers? Or just distributed LEO compute? - Data Center Dynamics](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQU50MnNYeUN3OUdKd21Md0lkR21PNXhrU0Z3TEF3RWRnenFfaGFKY0V4anJaUy1HWEZUSmtZR3VxbXNfVVNfckppVVRmQ0R3eUp5RFRuSl91bkxoTldmd0c3TTZ2REdPMlpkQzE1aFN4eXpOTXM4SURyM3ZtSl96aUNpc1RfNm1NcTJXZzhMNG1lNVdkWkNWbjBZalpiTU8xWnc?oc=5)
-- [AI’s Data Center Crunch Sends Compute Ambitions into Orbit - ERP Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTdRbE9KNjVEV0VOT3dMZVlrS09FMGMxQlhhZXBCS3E5WjFHNDI5VHUtanpnYW5VdHNhQ1o2Zy1zTXlJeGhEUWtxdVVVMG1CNjZzc1l1MktVc0c2SW55WlgtNElFa25JSDFCNWxrS1hfeTl6UDFIQVplMldyQ0JVTg?oc=5)
-- [Comparing Space-Driven Data Center Strategies: Modular Satellites vs. Integrated Rocket Nodes - Data Center Frontier](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ1o5RmRUUkc0SzFERlpFekRXZFpPTjNKbW4zMkp2Y00tTl8xQW1ZQTZ2RFVaWHZVbXJxdGctaHpubjVndGNjbGg5MTNwa1dfZGlmSldVYlhOeUZqWDNsVlpaQ2s5UjVfSDRabndYNGE2YUxnWGpNZ2k1dGlnVHFzeV9obWd4U3JOZDY4NmxVdjBjS1VudDhxR0xGQ1ZpVmxuR3BUUUJodUphS1AwU2d5Z1A3eEUwaHdCWnN4NzU4Qk53UERvRDZKYmQxTXU5ZnU5blByWWhCaU9wc2tsbUp5X19qV0VMT2JVemY2bXRwTEM2Zw?oc=5)
-- [Four things we’d need to put data centers in space - MIT Technology Review](https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUlRTUJSdlozb0JUdWdjWjlFQ2hVNmFNRklTZXU1OVhsR0Y2aS0xSU05d3lyd2pyT041QTdBeG1VYndOTkx6MEZwaWJWSkkyZTVKSDA4RFBUYWppcm5YdEFTOVNRcExsSGRiQXdtQUZHclA0Q3JDNFhNeXRILWtjS0gtaTBSdEhpU09NV0VBdl92RFJISkhOMHBGQkNWQzRvamtyTtIBqgFBVV95cUxPd21CU0lVOUdrNVZFZFVGSTc2eHdTWlF5WUY5UGRtOUdTU2p3VmVSYWFRM3EyWC1ESDFCSWduR1J4ekwza29tV2xJVE1tbTU0bTd2dGdiMlRNWlpXZmh2a1ZfUTEzSE10R3lZRGRlVktyc3dSUnMzUk5ubm90WlVPMlZjMG1CaFE4MlJqemQyUkRlVTJ3UGNKQ0QzbE92ZEEwckhSUlk3dU9wZw?oc=5)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
 - No social-search signals, fallback to empty set.
 
