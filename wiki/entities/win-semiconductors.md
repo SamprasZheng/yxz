@@ -85,13 +85,15 @@ The read (the pass's load-bearing datapoint): the Q3 margin jump is **caused by 
 
 The read: October's +31.9% YoY (on top of the Q3 record) shows the AI-optical + LEO-RF demand vector carrying into Q4 even as handset-GaAs enters its seasonal trough — the mix-shift (infra + optical > half of revenue) is now what *sets the floor*. The guided Q4 QoQ deceleration to low-single-digit growth is seasonal, not demand-driven; the ~37–39% GM guide says the cluster-defining margin step-up (§ above) holds into year-end rather than reverting. This fourth straight record month is the strongest single-name confirmation in the phased-array cluster that the twin ODC/AI-optical + LEO vector is a *sustained* pull on Taiwan's compound-semi foundry tier, not a one-quarter spike.
 
+> **Open re-check (as of 2026-12-05):** the **November-2026 monthly print** (Taiwan monthly-revenue cadence ~5th–10th of the following month) was **not yet published** at this pass. Watch for whether it holds the fourth-record level (would be a *fifth* straight record month) or confirms the guided seasonal QoQ softening into year-end (歲末歲修 + handset-PA trough). Next deepen pass of this cluster should resolve both the Nov + Dec monthly prints against the Q4 法說 (late-Jan-2027) actuals.
+
 ## LEO Satellite Positioning
 
 **Global leader in LEO-spec PA foundry services.** LEO constellations (Starlink, Amazon Kuiper class) drive demand for the GaAs/GaN RF front-end PA chips Win fabricates; with Starlink V3 (more laser ISLs, higher power) and AI-computing-satellite RF demand, Win is one of the most direct upstream beneficiaries in the LEO supply chain. *(Specific named-customer foundry contracts are not publicly confirmed by Win; treat constellation attribution as market-level, not contractual.)*
 
 ## Six-region foundry context
 
-Win is the Taiwan node of the GaN/GaAs RF foundry tier mapped in [[synthesis/phased-array-rf-frontend-supply-chain]]: it competes with the captive/IDM GaN lines of **Qorvo / [[entities/macom]] (US** — MACOM having absorbed Wolfspeed's RF GaN-on-SiC business in 2023, after which Wolfspeed exited RF entirely to focus on SiC substrates/power), **STMicro / Infineon (Europe)**, **Sumitomo / Mitsubishi (Japan)**, and the sovereign-by-sanction domestic GaN build-out in **China (CETC-affiliated)**. Win's edge is merchant-foundry scale and >50% GaAs share; its structural limit is the same as the rest of Taiwan's RF stack — foundry-strong, **system/space-grade-integration-absent** ([[synthesis/leo-taiwan-odc-gap]]).
+Win is the Taiwan node of the GaN/GaAs RF foundry tier mapped in [[synthesis/phased-array-rf-frontend-supply-chain]]: it competes with the captive/IDM GaN lines of **[[entities/skyworks|Skyworks(-Qorvo)]] / [[entities/macom]] (US** — Qorvo's captive GaN + ex-Anokiwave beamformers folded into Skyworks in the ~US$22B combination completed 2026-10-05; MACOM having absorbed Wolfspeed's RF GaN-on-SiC business in 2023, after which Wolfspeed exited RF entirely to focus on SiC substrates/power), **STMicro / Infineon (Europe)**, **Sumitomo / Mitsubishi (Japan)**, and the sovereign-by-sanction domestic GaN build-out in **China (CETC-affiliated)**. Win's edge is merchant-foundry scale and >50% GaAs share; its structural limit is the same as the rest of Taiwan's RF stack — foundry-strong, **system/space-grade-integration-absent** ([[synthesis/leo-taiwan-odc-gap]]).
 
 ## Company lineage + long-horizon view (拉長時間軸)
 
@@ -118,6 +120,7 @@ See [[concepts/leo-value-chain]] upstream RF segment.
 - [[entities/ascend-tech]]
 - [[entities/huatong-pcb]]
 - [[entities/macom]]
+- [[entities/skyworks]]
 - [[synthesis/phased-array-rf-frontend-supply-chain]]
 - [[synthesis/leo-taiwan-odc-gap]]
 - [[synthesis/orbital-data-center-six-region]]
