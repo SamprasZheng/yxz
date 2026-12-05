@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-05
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-05T03:42:58.495Z
+
+Key web signals:
+- [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents - NVIDIA Developer](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFhwM3A4YlFCZ2c4RzhFRlBOenMxWmtlLTVVc0RlMHpvNXRwdTBSLUs5VlJIYWpTdll3ZWZjRjFpWlFGcFh3b2lUUjNERDFzRzNINmozdWMxY1l4TVdUYnUzZm9hOTJIMTJoX2tDWHVjUEFCQVlvek04aEJtVU9tR2VjZDJqLVlEd09FbTRmc3dyRkU1TzFmaHRqVjFnREFHUDVzNmk4UHN6cjJmb2JZX3BkcnJ0RF9RdnlZWkEwVi1YVU1HU1E?oc=5)
+- [Cisco partners with Thales to extend secure AI infrastructure into orbit - SatellitePro ME](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWRDcUU2WDdTZEFkdUVGUEZ3Smg3NTJNY1hSX3U4RFJWSDNrU2t6dUxPZFJwbEVRMG9uRVdfejgtb1hXY19iN3ZTSlIyenRibTE3bjF2a2xlTmF1ZVpwTmkxN3lfWTVRT1c4RW5WbFg1Vm5sZzM4ZkdGa2xVODBXZHdsbUYtU2Y5UVNIeHphUFVYUlhUSl9MbHQzNjFMSTE4YzlYd0M5emM?oc=5)
+- [10 Tech Trends That Will Impact the Space and Satellite Industry in 2027 - Via Satellite](https://news.google.com/rss/articles/CBMixAFBVV95cUxOYlA5VGNMLWZJd05kcG5VbWZzdVhubVN1S01GdVpscW14YW1WTXdtaDlXVXljd19TWVg5TGx4SndweUVGcE1vNFc4TmNGV1NIbGM1dm5IY1Uza3pZcnI4eDc4SEIzNmEyNFVkcTRRajVBeEJWMXZjUkZoYzZsbzlLMTVWQnVvY3pkRjV2SUJBVzJiY2JxS3VrWWxCVE15V3FQQVVCdTJlRmlIQl9EYm43M3ljOWpjaE40Q3dpbWpXV2pNZGdm?oc=5)
+- [NVIDIA introduces Space Computing for orbital data centers - Engineering.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWVOU05ZTl9XTk9TNW5vbnB2bGw3MXk0dW9sekZkSHNsdEJLSXJUMFMwQy01dDlCQVBodnpoQWRuZDJ0ckRVdmFHdjI5MWVTY0I3WFl5ZUZCdzhHVEVVLVJzQ1VXMk9xVGRJVU9Oa2VkbzA4eGhBQWFpOXpVNnZiZndJVEltT2s4NWw0S29DeEc?oc=5)
+- [Cisco to bring networking and security to orbital infra with Thales Alenia - SDxCentral](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZW1IdE5tY0NKWmgwNXlqREFocFhCTzRDc1dCa3BKZ3dEb205bUhKUHA0SzU3b0JFZGd6N1JfemEzVUNOWFh1SDg4OTBnN3U0WWV5bXl6LW9uNnVJVExUYnFVX290TFdHR3pvNmVsNXhiem5YeXE3czlBM2RvcEF4UXdWVEFjUkFULXdEMFJnb1p6SlZfS3NaNHJPSHRCM0Z5ZEd1cFZYaXV0SlE?oc=5)
+- [NVIDIA expands AI computing into orbit with Kyber Galaxy and GeoNeMo - Beinsure](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE16RmlHa0ZKOHlBYVVpSnJ3SlhEX1ZwYXBLLVNyZThDX0JaaHhFVkZRZTZjUGtVMHhkMlJhMmtRMnVWZXlnYU85dkp6VWlIVGdBa0xETzVPbENldGd5U29LN3hGQVMxTTgwQUNHdWxTcmdVV2psWG9uZ21VS3ItejlMRnRFVUI2QnBtWUV6cTZ2bm5CUW9RZFFubw?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-04
 
 - Market/Sentiment stance: **neutral** (score 0)
@@ -242,25 +263,5 @@ Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
 
 Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-11-23
-
-- Market/Sentiment stance: **neutral** (score 0)
-- Web signals collected: 0
-- Social-search signals collected: 0
-- Updated at: 2026-11-23T02:56:06.337Z
-
-Key web signals:
-- [ASCEND Project](https://ascend-horizon.eu/)
-- [CORDIS ASCEND Fact Sheet](https://cordis.europa.eu/project/id/101082517)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- Web signals fetch failed: HTTP 503 Service Unavailable
-- Social-search fetch failed: fetch failed
-- No web news signals, fallback to empty set.
 - No social-search signals, fallback to empty set.
 

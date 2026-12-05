@@ -13,6 +13,23 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-05
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 2
+- Social-search signals collected: 0
+- Updated at: 2026-12-05T03:42:58.495Z
+
+Key web signals:
+- [Polkadot (DOT) Review 2026: JAM, Hard Cap & The Honest Verdict - Coin Bureau](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYcnpBakw3WFNGZEpKTzRsWjRjb3o0OXlGTlNMaEFYa0x3ZGRlRHRINXdBdm1QT0JESHVIUDNyaVpEQ1V4X0RqODlUcjZnbGF3NE1aSw?oc=5)
+- [Top Polkadot Projects in 2026: Best DOT DApps For DeFi, RWA & Privacy - Coin Bureau](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ycGk3TXVQZTBWaVZGaHdkb01jOUFTQkpiWUgxRnZwZk10OVoyemRqMEVOY0cyQkhYcm42YkNXZ016MXczcHZYeU5DSFZpZnVRZmpieXd6czYyenl3SFdldFB2bw?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((Polkadot OR JAM OR parachain OR coretime) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(Polkadot%20OR%20JAM%20OR%20parachain%20OR%20coretime)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-04
 
 - Market/Sentiment stance: **neutral** (score 0)
@@ -210,25 +227,5 @@ Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((Polkadot OR JAM OR parachain OR coretime) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(Polkadot%20OR%20JAM%20OR%20parachain%20OR%20coretime)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
 
 Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-11-23
-
-- Market/Sentiment stance: **neutral** (score 0)
-- Web signals collected: 0
-- Social-search signals collected: 0
-- Updated at: 2026-11-23T02:56:06.337Z
-
-Key web signals:
-- [Polkadot Docs: Obtain Coretime](https://docs.polkadot.com/parachains/launch-a-parachain/obtain-coretime/)
-- [Polkadot Wiki: Elastic Scaling](https://wiki.polkadot.com/docs/learn-elastic-scaling)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((Polkadot OR JAM OR parachain OR coretime) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(Polkadot%20OR%20JAM%20OR%20parachain%20OR%20coretime)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- Web signals fetch failed: HTTP 503 Service Unavailable
-- Social-search fetch failed: fetch failed
-- No web news signals, fallback to empty set.
 - No social-search signals, fallback to empty set.
 

@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-05
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-05T03:42:58.495Z
+
+Key web signals:
+- [ESA Antennas & 6G: ACE Technologies' Global RF Strategy - The Worldfolio](https://news.google.com/rss/articles/CBMiygFBVV95cUxPczN4TzRLMmlQZm1WQldfbTBrYjd4TzY1eGxJOW02NmZOWXduVk4tSElqV0tJRkZUV3pxaHB5dUxoTm02X0FybFkxNk1oYjNWMlNOWHNFUFZTR2NmWXNHMlNEVXE1UTNQT1RoWERjMkh4RVRBazhDc1FvYnZPVnlIdXNpVjVNTGV3M0VUT3pUc2dSVnRqZUtfNTdiUVlacnF6WkVSTXdBcGpfdnRmWGxYNF9qOHZ2elJpVVYyVmxJaUk4cV81WGprX3FB?oc=5)
+- [Foxconn Showcases Pearl Satellites and Communications Technologies at TASTI 2026 - I-Connect007](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMHpCZ1h1b0dJOXY2MVNmeE9Tc1VMeExvNVZsRUtuY0hucWFjdEM5bXpOSVJOcndIUG1LMFFzaVZvaE90QmpJTFI1bEtXelQ3UjFpWFB5cWdRbVNlV3VVUU5velNwX2FNMTJNdHBFbXBPTjlCdHoyY1BBdEYwdldjQUZKc1lzTTlQU3J0bldCMndwYTE1UnRGVXFOZXpSdHF0TFlYR0hKUWNPQkp3Z3FOTVlybkNtU3YzZ2FSYl9DUC1fdkI3WExZMy13?oc=5)
+- [STARE: a semiconductor-integrated transmit-array architecture for 6G beamforming - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43RmV6VlN1YUVXZkVGTVJZaUp6dFJOZTVIdWk2XzRqNnFBdm9HU2xTcTdmM0ZEcWxEejNxZW1IN05KcmlMbXlYaFpTWVB3Nk1aMXRIWnN5MXlISnY4bFNR?oc=5)
+- [EnSilica Joins 5G-aNTeNna Consortium to Advance Ka-Band 5G-NTN User Terminals - satnews.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWpodjlhYjBuUEhvM244RlA1Z283VnhuemdYMVc3MHp0MnpnXzNoLXNQZUJzUmNSU01oSDhyM3RTeEc2cG04OHpfWVNYR3J2SHBLRkxvMnB2R2NOcTFhQVYzdUVXMHhVX05yS1VyelRHT1o1TThoeFFiS240Ym51WUhnSFhJM3pveVdjMHpZRUpQbHNRV0h3X3kyQUxDZ3E5NVRTc2Y2UFQ0YWRVOWc?oc=5)
+- [Rohde & Schwarz and Pegatron validate FR3 phased array technology for dual stream MIMO at 13 and 15 GHz - Bisinfotech](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFl5RFRjeF9KX0dNYW1XTzZYODZINlR6UThrR2hna1RvcVhjLWo0WjREQ3p0aERHOG1JeGdjZW5FZlo0Z19KcG9UTlB3QVpCWXZyYTMyLU1pcUFQSG5CZGUtSTNYUVhwdEFUbWNhXzdZYmViODl0clM2SW1TZU11bXBsYm9WcEhDRldZYnNKUmxld3ByTUFrdjhkYXVuMGZPNE9YNmtzU3FLZmV6bUgyVWhfV2J0dnFkZmFNYUZ6Sk01bkhucXFBQTZR?oc=5)
+- [Dimensionality reduced antenna array for beamforming/steering - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByS3pGS3VlR3IxZ0lvS3JIejZfY0dDNllnTzhPUExmbkQ2VmlGbGRFUWFJejUxVXlCVW5ZVm4zckUwUzJxUHFlYzY1aGI2TzJNRmU3dU96LU9mUHEzcVl3?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((phased array OR SATCOM OR beamforming OR satellite communication) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(phased%20array%20OR%20SATCOM%20OR%20beamforming%20OR%20satellite%20communication)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-04
 
 - Market/Sentiment stance: **neutral** (score 0)
@@ -242,25 +263,5 @@ Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((phased array OR SATCOM OR beamforming OR satellite communication) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(phased%20array%20OR%20SATCOM%20OR%20beamforming%20OR%20satellite%20communication)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
 
 Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-11-23
-
-- Market/Sentiment stance: **neutral** (score 0)
-- Web signals collected: 0
-- Social-search signals collected: 0
-- Updated at: 2026-11-23T02:56:06.337Z
-
-Key web signals:
-- [NASA NTRS: Adaptive and Phased Array Antennas](https://ntrs.nasa.gov/citations/20040105615)
-- [NASA HPSC](https://www.nasa.gov/game-changing-development-projects/high-performance-spaceflight-computing-hpsc/)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((phased array OR SATCOM OR beamforming OR satellite communication) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(phased%20array%20OR%20SATCOM%20OR%20beamforming%20OR%20satellite%20communication)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- Web signals fetch failed: HTTP 503 Service Unavailable
-- Social-search fetch failed: fetch failed
-- No web news signals, fallback to empty set.
 - No social-search signals, fallback to empty set.
 

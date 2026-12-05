@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-05
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-05T03:42:58.495Z
+
+Key web signals:
+- [How MCP Connects AI Agents — and What Production Adoption Requires - Snowflake](https://news.google.com/rss/articles/CBMifEFVX3lxTE9HbzNKTERyeDB0TEJ2ZnBLUU9KUlNpclE5YkxWNWFQeHVwSjUwQlpsYWp4U2g0SXFCRng1LVVJTlFOb1FTSGFqZDVOcjhzMVJUem8tUllpdm1ib3k4LVBsZkpmTXI4eXJYRS14Z043ZjlwV3JJUzNjYmNaNGQ?oc=5)
+- [How to become an AI engineer: 5 must-have skills and the online courses from universities that teach them - Forbes India](https://news.google.com/rss/articles/CBMihAJBVV95cUxNVThVX2hrZVBGZi1lc2dYZlBqMTBtS2dORnFydEt1a3hxZVJKWTZGNXgxZWJkT183TFNxWkJ2ZVFWZ00ybng0SnZuTVhCTDF5NHBOS1diZjZQU3VRRlFHTUUxMmp4SUtvZXhFQUFMbzFXbU1YUzdOUmI5NzNBRjU4VW1PSDU0cVo4NW9aaUNmX0l6ci1PdUpDdkN2YTRlV3hBUGw1RjdmZjJnYWNOWGg5WWlmZHh0OWwtNlVtc3ZzQ1JNTF9jUVQ4bVptZXBoV0R4c2dXRDVBOFRHRVRWc2g2dnNQbWlRUDZRYTFxQnVVZThoeElHclBweXkwWWM0d240UGNxVdIBhAJBVV95cUxNVThVX2hrZVBGZi1lc2dYZlBqMTBtS2dORnFydEt1a3hxZVJKWTZGNXgxZWJkT183TFNxWkJ2ZVFWZ00ybng0SnZuTVhCTDF5NHBOS1diZjZQU3VRRlFHTUUxMmp4SUtvZXhFQUFMbzFXbU1YUzdOUmI5NzNBRjU4VW1PSDU0cVo4NW9aaUNmX0l6ci1PdUpDdkN2YTRlV3hBUGw1RjdmZjJnYWNOWGg5WWlmZHh0OWwtNlVtc3ZzQ1JNTF9jUVQ4bVptZXBoV0R4c2dXRDVBOFRHRVRWc2g2dnNQbWlRUDZRYTFxQnVVZThoeElHclBweXkwWWM0d240UGNxVQ?oc=5)
+- [Model Context Protocol: Standardizing AI Data Integration for Financial Markets - Nasdaq](https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5)
+- [From requirements to verification: IBM Engineering AI Hub 1.4 helps accelerate engineering productivity with AI - IBM](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5VNlE1QnRFZ0NFVGpDVzVzTGRzS0ZoQzVzcHFzaXQtOFZSQlJURTJ1TFZGd3lzdDg1TDg2bXVEMFZaYWRvbmthQzZBLXVjVGdrY0QtZXN5cVhPeUphd19aNWhUSE55MGJkbmw1WFVZcUtGN2Q4cktWZ2NRb0k2NjZZT04wN1Q1djZYRVBEby1OLVFoZTl1VUl4RDE?oc=5)
+- [MCP Security Crisis: Systemic Design Flaws in AI Agent Infrastructure - Cloud Security Alliance (CSA)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORThIRGlwUGk0dDRHcjNBakZkYjhYUjlDODltNVh6UjIwdTBMNGx3eHQ1bFNuak9Wem9Zd3V5b09JS21sclNJZnRrX3pzNThfQk55MWprU3ZRMEgzUEQ1YXdwMjN6aFRJUHdjVG9UUlVvNWItTjBqTW4wNmhsTnB6WEwyUjVuQ3N4Z2tVV01DVUJTUEp6YWFsS1dnNkw0aVNjRndiZkV5NnU4Zw?oc=5)
+- [Pinterest Deploys Production-Scale Model Context Protocol Ecosystem for AI Agent Workflows - infoq.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE85amdNZ1R2cEpJYm1PNmhSQ0RoWDd0dWpQaU43elZRMXo4dGJaeUNrQ1ZPem1nVm9BUDhSSEhHQXNVUHNGcm9QOWtBQmU4cWREM0dqZk9sRm1wZ1Z4QW42Z2MtYzRvQml2ZHNz?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((MCP OR model context protocol OR applied AI engineering) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(MCP%20OR%20model%20context%20protocol%20OR%20applied%20AI%20engineering)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-04
 
 - Market/Sentiment stance: **neutral** (score 0)
@@ -242,25 +263,5 @@ Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((MCP OR model context protocol OR applied AI engineering) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(MCP%20OR%20model%20context%20protocol%20OR%20applied%20AI%20engineering)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
 
 Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-11-23
-
-- Market/Sentiment stance: **neutral** (score 0)
-- Web signals collected: 0
-- Social-search signals collected: 0
-- Updated at: 2026-11-23T02:56:06.337Z
-
-Key web signals:
-- [Model Context Protocol](https://modelcontextprotocol.io/)
-- [NVIDIA Blackwell Architecture](https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((MCP OR model context protocol OR applied AI engineering) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(MCP%20OR%20model%20context%20protocol%20OR%20applied%20AI%20engineering)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- Web signals fetch failed: HTTP 503 Service Unavailable
-- Social-search fetch failed: fetch failed
-- No web news signals, fallback to empty set.
 - No social-search signals, fallback to empty set.
 
