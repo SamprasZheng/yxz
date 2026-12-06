@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-06
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-06T03:21:49.316Z
+
+Key web signals:
+- [ESA Antennas & 6G: ACE Technologies' Global RF Strategy - The Worldfolio](https://news.google.com/rss/articles/CBMiygFBVV95cUxPczN4TzRLMmlQZm1WQldfbTBrYjd4TzY1eGxJOW02NmZOWXduVk4tSElqV0tJRkZUV3pxaHB5dUxoTm02X0FybFkxNk1oYjNWMlNOWHNFUFZTR2NmWXNHMlNEVXE1UTNQT1RoWERjMkh4RVRBazhDc1FvYnZPVnlIdXNpVjVNTGV3M0VUT3pUc2dSVnRqZUtfNTdiUVlacnF6WkVSTXdBcGpfdnRmWGxYNF9qOHZ2elJpVVYyVmxJaUk4cV81WGprX3FB?oc=5)
+- [Foxconn Showcases Pearl Satellites and Communications Technologies at TASTI 2026 - I-Connect007](https://news.google.com/rss/articles/CBMiygFBVV95cUxNMHpCZ1h1b0dJOXY2MVNmeE9Tc1VMeExvNVZsRUtuY0hucWFjdEM5bXpOSVJOcndIUG1LMFFzaVZvaE90QmpJTFI1bEtXelQ3UjFpWFB5cWdRbVNlV3VVUU5velNwX2FNMTJNdHBFbXBPTjlCdHoyY1BBdEYwdldjQUZKc1lzTTlQU3J0bldCMndwYTE1UnRGVXFOZXpSdHF0TFlYR0hKUWNPQkp3Z3FOTVlybkNtU3YzZ2FSYl9DUC1fdkI3WExZMy13?oc=5)
+- [STARE: a semiconductor-integrated transmit-array architecture for 6G beamforming - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43RmV6VlN1YUVXZkVGTVJZaUp6dFJOZTVIdWk2XzRqNnFBdm9HU2xTcTdmM0ZEcWxEejNxZW1IN05KcmlMbXlYaFpTWVB3Nk1aMXRIWnN5MXlISnY4bFNR?oc=5)
+- [EnSilica Joins 5G-aNTeNna Consortium to Advance Ka-Band 5G-NTN User Terminals - SatNews Publishers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWpodjlhYjBuUEhvM244RlA1Z283VnhuemdYMVc3MHp0MnpnXzNoLXNQZUJzUmNSU01oSDhyM3RTeEc2cG04OHpfWVNYR3J2SHBLRkxvMnB2R2NOcTFhQVYzdUVXMHhVX05yS1VyelRHT1o1TThoeFFiS240Ym51WUhnSFhJM3pveVdjMHpZRUpQbHNRV0h3X3kyQUxDZ3E5NVRTc2Y2UFQ0YWRVOWc?oc=5)
+- [Rohde & Schwarz and Pegatron validate FR3 phased array technology for dual stream MIMO at 13 and 15 GHz - Bisinfotech](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFl5RFRjeF9KX0dNYW1XTzZYODZINlR6UThrR2hna1RvcVhjLWo0WjREQ3p0aERHOG1JeGdjZW5FZlo0Z19KcG9UTlB3QVpCWXZyYTMyLU1pcUFQSG5CZGUtSTNYUVhwdEFUbWNhXzdZYmViODl0clM2SW1TZU11bXBsYm9WcEhDRldZYnNKUmxld3ByTUFrdjhkYXVuMGZPNE9YNmtzU3FLZmV6bUgyVWhfV2J0dnFkZmFNYUZ6Sk01bkhucXFBQTZR?oc=5)
+- [Dimensionality reduced antenna array for beamforming/steering - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByS3pGS3VlR3IxZ0lvS3JIejZfY0dDNllnTzhPUExmbkQ2VmlGbGRFUWFJejUxVXlCVW5ZVm4zckUwUzJxUHFlYzY1aGI2TzJNRmU3dU96LU9mUHEzcVl3?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((phased array OR SATCOM OR beamforming OR satellite communication) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(phased%20array%20OR%20SATCOM%20OR%20beamforming%20OR%20satellite%20communication)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-05
 
 - Market/Sentiment stance: **neutral** (score 0)
@@ -229,27 +250,6 @@ Data quality notes:
 - Web signals collected: 10
 - Social-search signals collected: 0
 - Updated at: 2026-11-25T04:57:43.568Z
-
-Key web signals:
-- [Low-voltage U-shaped RF MEMS shunt switch integration for K-band phased array beam steering - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zZFM5bkJRdm5CaDV2ajNBT01wRjFZeE1zSnRKTHp1RVlRcnR0S2FnbXdIWVBBcVBYMFV5SkdReFVvY2hwbFUtbVRWdmNPdTYzeFpDSVoxLW0xOG5aUFJz?oc=5)
-- [SWaP benefits of highly integrated multibeam beamformers for payload phased-array antennas - Military Embedded Systems](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNREYtMk56U3dUN3BGd191akVyQjlfdlA2TmdhWEkzQ0JKX21OYW5pOXIyRjZjSzg1WkQ0ZTZGRmVuYTVqZm42Tm5JNHVvNnpxZDhCYzlBeTFMY0pMSndfNFEyTzNJN2RCUVY4cHQ0a2VOWnczbVpKNzEwd090TUxFV1JkaVhXREJ5TzZRSmpPTW5RWDNZMTFEMElGZDRRUU5nYXUzRDVILVB5a3dSSFh2YlpHZHlXRDVoWGxuYVZQNUlKT0gtMHVEUV9oWFA0bXNncnc?oc=5)
-- [Dimensionality reduced antenna array for beamforming/steering - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByS3pGS3VlR3IxZ0lvS3JIejZfY0dDNllnTzhPUExmbkQ2VmlGbGRFUWFJejUxVXlCVW5ZVm4zckUwUzJxUHFlYzY1aGI2TzJNRmU3dU96LU9mUHEzcVl3?oc=5)
-- [Sivers Semiconductors Awarded European Space Agency Contract for Next-Generation SATCOM Beamforming ICs - Sivers Semiconductors](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV05XaGt2ckF6THFTSkJpcFdoSWVfSS1JX3pYTWNxUHFTM2w0cjBnWTgwSGxXZEhzVUtZTlpGbVB6OGZ0WTViTGJjNkJOQU8tZWtpRzBnYWNHdThnM1J5eVJkVFVkY1JjQThsNmhaY3lTQnd5d1JKLWxGV001bHJUcDhvYUlua1pJTkNiUlRVWjUwLUh1TXk5UkN2NTNZLUhQLWRVanJHQmZ4LVhlMTFJQVF0UkNKUXVBV0xGSVJUbXhrQ2RXYWNaNUtiS2UxdklLSHpYX01Rb1RZWEpiYWl0akFB?oc=5)
-- [Dynamic beam-stabilized, additive-printed flexible antenna arrays with on-chip rapid insight generation - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5M1FDVm9vU0UxZzRWYWxBdEp3ejlQR2M4aXNoWnY5aHNHYWdhZjJPV2VoX1ljV2QyTjJjbVh4aWgxRXFRZWdQUVZFZFJuY1gwN0pnZXpGendIWE5oN2M0?oc=5)
-- [Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integrated sensing and communication - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XS3d3MGZtalRaeURVYnpQR2VQSHAxVGw4MV80NFRFZkM3WTZFYVRtUlg2M3kwbWwwelhKZFc4RDRiVXJ2bWxKb0RTOG5LN296c0IzSEo1aExmRWNucklv?oc=5)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((phased array OR SATCOM OR beamforming OR satellite communication) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(phased%20array%20OR%20SATCOM%20OR%20beamforming%20OR%20satellite%20communication)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-11-24
-
-- Market/Sentiment stance: **neutral** (score -1)
-- Web signals collected: 9
-- Social-search signals collected: 0
-- Updated at: 2026-11-24T06:12:15.135Z
 
 Key web signals:
 - [Low-voltage U-shaped RF MEMS shunt switch integration for K-band phased array beam steering - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zZFM5bkJRdm5CaDV2ajNBT01wRjFZeE1zSnRKTHp1RVlRcnR0S2FnbXdIWVBBcVBYMFV5SkdReFVvY2hwbFUtbVRWdmNPdTYzeFpDSVoxLW0xOG5aUFJz?oc=5)
