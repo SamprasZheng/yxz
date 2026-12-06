@@ -90,3 +90,4 @@ A structural, falsifiable long-horizon read — explicitly a scenario:
 - [[synthesis/phased-array-rf-frontend-supply-chain]] · [[synthesis/polkadot-2026-jam-tokenomics-six-region]] — sibling six-region/long-horizon syntheses
 - [[synthesis/leo-taiwan-odc-gap]] — same "Taiwan strong upstream / absent in new midstream" pattern
 - [[concepts/xcm]] — Polkadot cross-chain M2M messaging (adjacent rail)
+- [[concepts/dotusd]] — Polkadot's native stablecoin; its 2026-11-11 DAO Strategy Mandate (Ref #1954) adds a DOT-collateralised rail + a private-payments app, a sovereign-stablecoin entrant into this consumer/agentic-payments thesis

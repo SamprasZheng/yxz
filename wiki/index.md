@@ -138,6 +138,7 @@ type: index
 - [[concepts/regionx]] — Coretime secondary market; sub-core purchases; dynamic depreciation pricing
 - [[concepts/xcm]] — Cross-Consensus Messaging: Polkadot's trustless cross-chain asset/message protocol; V5 planned 2025
 - [[concepts/dot-hard-cap]] — 2.1B DOT supply ceiling; Referendum 1710 (81% approval); enacted/live March 14, 2026 ("Pi Day"); annual issuance ~120M → ~56.9M DOT (≈−52.6%)
+- [[concepts/dotusd]] — Polkadot's first protocol-native stablecoin; USDT-PSM Phase 1 live ~2026-10-08 (Ref #1944); DOT-vault Phase 2 gated on Ref #1942; PCF "DAO Strategy Mandate" (Ref #1954, ~97.3%, 2026-11-11) makes it + a private-payments app the consumer-pivot lead; 2026-10 XCM supply-accounting exploit (~$1.38M Treasury loss); split from dot-hard-cap 2026-12-06
 - [[concepts/proof-of-personhood]] — Replaces staking with human-weighted validation; DIM1/2/3 rollout; announced Berlin 2025
 - [[concepts/technological-republic]] — Thesis that US power is rooted in state-directed engineering ambition; Silicon Valley has abandoned this heritage for consumer trivialities
 - [[concepts/soft-belief]] — Shared national/cultural purpose and willingness to confront ideas; cultural prerequisite for civilization-scale achievement
