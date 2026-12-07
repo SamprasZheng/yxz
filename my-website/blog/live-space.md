@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-07
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-07T03:40:35.378Z
+
+Key web signals:
+- [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents - NVIDIA Developer](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFhwM3A4YlFCZ2c4RzhFRlBOenMxWmtlLTVVc0RlMHpvNXRwdTBSLUs5VlJIYWpTdll3ZWZjRjFpWlFGcFh3b2lUUjNERDFzRzNINmozdWMxY1l4TVdUYnUzZm9hOTJIMTJoX2tDWHVjUEFCQVlvek04aEJtVU9tR2VjZDJqLVlEd09FbTRmc3dyRkU1TzFmaHRqVjFnREFHUDVzNmk4UHN6cjJmb2JZX3BkcnJ0RF9RdnlZWkEwVi1YVU1HU1E?oc=5)
+- [Cisco partners with Thales to extend secure AI infrastructure into orbit - SatellitePro ME](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWRDcUU2WDdTZEFkdUVGUEZ3Smg3NTJNY1hSX3U4RFJWSDNrU2t6dUxPZFJwbEVRMG9uRVdfejgtb1hXY19iN3ZTSlIyenRibTE3bjF2a2xlTmF1ZVpwTmkxN3lfWTVRT1c4RW5WbFg1Vm5sZzM4ZkdGa2xVODBXZHdsbUYtU2Y5UVNIeHphUFVYUlhUSl9MbHQzNjFMSTE4YzlYd0M5emM?oc=5)
+- [10 Tech Trends That Will Impact the Space and Satellite Industry in 2027 - Via Satellite](https://news.google.com/rss/articles/CBMixAFBVV95cUxOYlA5VGNMLWZJd05kcG5VbWZzdVhubVN1S01GdVpscW14YW1WTXdtaDlXVXljd19TWVg5TGx4SndweUVGcE1vNFc4TmNGV1NIbGM1dm5IY1Uza3pZcnI4eDc4SEIzNmEyNFVkcTRRajVBeEJWMXZjUkZoYzZsbzlLMTVWQnVvY3pkRjV2SUJBVzJiY2JxS3VrWWxCVE15V3FQQVVCdTJlRmlIQl9EYm43M3ljOWpjaE40Q3dpbWpXV2pNZGdm?oc=5)
+- [Cisco to bring networking and security to orbital infra with Thales Alenia - SDxCentral](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZW1IdE5tY0NKWmgwNXlqREFocFhCTzRDc1dCa3BKZ3dEb205bUhKUHA0SzU3b0JFZGd6N1JfemEzVUNOWFh1SDg4OTBnN3U0WWV5bXl6LW9uNnVJVExUYnFVX290TFdHR3pvNmVsNXhiem5YeXE3czlBM2RvcEF4UXdWVEFjUkFULXdEMFJnb1p6SlZfS3NaNHJPSHRCM0Z5ZEd1cFZYaXV0SlE?oc=5)
+- [NVIDIA expands AI computing into orbit with Kyber Galaxy and GeoNeMo - Beinsure](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE16RmlHa0ZKOHlBYVVpSnJ3SlhEX1ZwYXBLLVNyZThDX0JaaHhFVkZRZTZjUGtVMHhkMlJhMmtRMnVWZXlnYU85dkp6VWlIVGdBa0xETzVPbENldGd5U29LN3hGQVMxTTgwQUNHdWxTcmdVV2psWG9uZ21VS3ItejlMRnRFVUI2QnBtWUV6cTZ2bm5CUW9RZFFubw?oc=5)
+- [Thales Alenia Space And Cisco Want To Bring AI Data Centers To Orbit - Finimize](https://news.google.com/rss/articles/CBMingFBVV95cUxPUWhqelFiUHItRWh3VUpaUy00MmZya1B1dTY0MnVXaHBpeUgtWkJqZTFtZGl5c2dCSmdVMV9QU1lMZmg5X2NpVWZObTFWVm5RLUo0VWlScG94Q19sejlVYndjYVlId2REOExfeDd5TFhhek5qR3M5ZE5TSENxQVB6RkxIdDZGSWh4UkJEWk0waEk5bHJhbThubENsOF9jdw?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-06
 
 - Market/Sentiment stance: **neutral** (score 0)
@@ -237,27 +258,6 @@ Key web signals:
 - [Why Sophia Space Deployed Computing Software In Orbit - Data Centre Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTZjQWppaG1BWVFEZXZSaTRrNmFuUXRvTEZwM0I0LVh4VThqakdYQXRSWExjdF9pOFpEcU1JQkh2YjZLU3oyMVVKTUpVTU80azhVSkVWUjlDUTVsUWdtNjFyQTNzOEVqb3MtM0w0SWpucy1Nb0xUZkhjZ2loemxGZ1huQlBwV1I2eVlWY2ozejNRX2lOZFE?oc=5)
 - [Orbital data centers? Or just distributed LEO compute? - Data Center Dynamics](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQU50MnNYeUN3OUdKd21Md0lkR21PNXhrU0Z3TEF3RWRnenFfaGFKY0V4anJaUy1HWEZUSmtZR3VxbXNfVVNfckppVVRmQ0R3eUp5RFRuSl91bkxoTldmd0c3TTZ2REdPMlpkQzE1aFN4eXpOTXM4SURyM3ZtSl96aUNpc1RfNm1NcTJXZzhMNG1lNVdkWkNWbjBZalpiTU8xWnc?oc=5)
 - [Satlyt Tests Satellite-Based Data Centers in Orbit - The Tech Buzz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUHJmSVJ4THVEdnJjdmJLX3g5UUxJbDBxY1h4S2NhdFYteFF4SWpnUnZqLXFUbDBaU3pvSXhwVHQxaklEZm5NYVdPS095ellWdUlQYVVRUV9mcTQ3OFFMb0Q0UHM2Rk41cXZDdHNnbnR6ZjVNNW83MExQTWhyVWxrdlJiMGZsU3RuQzNV?oc=5)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-11-25
-
-- Market/Sentiment stance: **neutral** (score 0)
-- Web signals collected: 10
-- Social-search signals collected: 0
-- Updated at: 2026-11-25T04:57:43.568Z
-
-Key web signals:
-- [Why Sophia Space Deployed Computing Software In Orbit - Data Centre Magazine](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTZjQWppaG1BWVFEZXZSaTRrNmFuUXRvTEZwM0I0LVh4VThqakdYQXRSWExjdF9pOFpEcU1JQkh2YjZLU3oyMVVKTUpVTU80azhVSkVWUjlDUTVsUWdtNjFyQTNzOEVqb3MtM0w0SWpucy1Nb0xUZkhjZ2loemxGZ1huQlBwV1I2eVlWY2ozejNRX2lOZFE?oc=5)
-- [Policy Considerations for Orbital Data Centers | Reports & Briefings | Sep 28, 2026 - Information Technology and Innovation Foundation](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWEZ5NkFFSXc1M25aMXNFLXFZQ1RPUVVzcnc5dzlMUVZGZkhjdEtIMl8tZ0FMUDlxQjN3ZkV4VUQ1bkdTUnhFQWNWeC1HQW8tdzF6UklpRHRvLVN3T3ZNSEZqdmpnM1U2b05fWkVsU3hybk9SRFVIamxXenlNX0JISzdFQ2pfdGpKaDUtZTAxbzkydw?oc=5)
-- [When satellites become AI agents, space data centers become the next AI frontier - CIO](https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2VSekJYdFNTYy1id2l6N25oX19BQ0ZkdDducXl2VFJlRmtkYWNFVTRhLXRlNzZpaWR0MjJJb1Qwd1BGNFZLR3ViWVZVSThCUjdLaDRneTg3TXRGVXJOYl9mQU05Y1dFY3EtTy1Kdmp3ZWJzWWwyWE4wZ2RNM3dwQnljMkpubWZDZkJtWlpiTktRZmUtYUV2ZHlIdmVYUU8wREJ2TmxWZHdfSUcyTkNIS2ZveUNWTjk2b2JHMA?oc=5)
-- [Orbital data centers? Or just distributed LEO compute? - Data Center Dynamics](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQU50MnNYeUN3OUdKd21Md0lkR21PNXhrU0Z3TEF3RWRnenFfaGFKY0V4anJaUy1HWEZUSmtZR3VxbXNfVVNfckppVVRmQ0R3eUp5RFRuSl91bkxoTldmd0c3TTZ2REdPMlpkQzE1aFN4eXpOTXM4SURyM3ZtSl96aUNpc1RfNm1NcTJXZzhMNG1lNVdkWkNWbjBZalpiTU8xWnc?oc=5)
-- [Satlyt Tests Satellite-Based Data Centers in Orbit - The Tech Buzz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUHJmSVJ4THVEdnJjdmJLX3g5UUxJbDBxY1h4S2NhdFYteFF4SWpnUnZqLXFUbDBaU3pvSXhwVHQxaklEZm5NYVdPS095ellWdUlQYVVRUV9mcTQ3OFFMb0Q0UHM2Rk41cXZDdHNnbnR6ZjVNNW83MExQTWhyVWxrdlJiMGZsU3RuQzNV?oc=5)
-- [Sophia Space Deploys Orbital Computing Software Across Multiple Kepler Satellites - StreetInsider](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnRBOFhWempQTlM5UVNreWk4UGZMYmo2MDFGNXVJT005WDl5Y216QlZoeFl4ZnlMc3l6bzIzZVMtY0VMSU5XQ3RCT3JkbzhBaU1JZlRMTzJFbkEwdWNsbGZLYTgwU1lOSGtlNnJYZ2ZfRzM1UTZ0djJPb2Q1bk1IQUhxa2NFMDUwME03UGFwbFFldHIybG1DWjhWSmFKZjMwQXZpUjJZeUE2amlVTHVrQzREZGNzSzI5T2hDSk1uaFdrSWdkSE5uS2paZk5TSWl5blE?oc=5)
 
 Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((space data center OR satellite compute OR orbital data center) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(space%20data%20center%20OR%20satellite%20compute%20OR%20orbital%20data%20center)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
