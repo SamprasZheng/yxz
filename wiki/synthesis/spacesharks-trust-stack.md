@@ -169,6 +169,16 @@ A focused re-verification of §13's three fastest-moving dated claims, now that 
 
 No layer's *architecture* changed; the four-layer thesis holds and its evidence is re-dated to 2026-11.
 
+## 15. 2026-12-07 re-check (向外抓取 / 數據查核比對) — all three §14 open items resolved
+
+A focused re-verification closing the three open re-check items the 11-14 pass left, now that their dated windows have arrived:
+
+1. **The EU Article 50(2) marking cliff passed 2026-12-02 on schedule — no further amendment.** Cross-verified across ≥4 independent surfaces (CSA research note, Usercentrics, Technology.org post-Omnibus breakdown, cobalt.legal) that the machine-readable-marking grace for pre-2026-08-02 GenAI systems — delivered through the **new Article 111(4)** four-month transitional provision the Digital Omnibus inserted — ran to **2 December 2026 and then closed**, with no reported postponement. As of today (2026-12-07, 5 days past) there is **no marking grace anywhere in the EU market**: Layer-1/Layer-4 provenance is now a hard, *live* market-access gate, while the Layer-3 calibration-as-assurance gate still sits at 2027-12 (Annex III) / 2028-08 (Annex I) — the two AI-trust clocks are now maximally split. For a Mission Desk agent this remains clean: build provenance-complete from day one and the marking obligation is satisfied on every Article 50 track by construction; the now-closed cliff only bit retrofit deployers. Detail on [[concepts/agentic-provenance]] §2 + §2.5 + §2.6 and [[concepts/calibrated-confidence-llm]] §"six-region".
+2. **C2PA v2.5 shipped 2026-10-09 (the open "any v2.5" item, now resolved).** Confirmed via the published spec listing + Content-Authenticity reporting: v2.5 supersedes v2.4 (Apr 2026) and adds **post-quantum signatures (ML-DSA)**, live-media delivery, trust-list-snapshot identifiers, and new `c2pa.modified`/`rendered`/`reviewed` actions. The Layer-1 `evidence_hash` / Layer-4 `policy_preset_hash` → C2PA content-hash / software-assertion mapping is unchanged, but the post-quantum move is a *long-horizon* hardening — it is the §2.6 "signed provenance becomes a default transport property by ~2035" trajectory taking a concrete step against the harvest-now-decrypt-later risk a multi-decade archival-trust horizon implies. See [[concepts/agentic-provenance]] §2.
+3. **Nemotron 4 still unreleased (re-checked 2026-12-07) — Super now slated "early 2027".** Four months past the mid-Aug-2026 reporting wave, NVIDIA has published no model card/weights/date/size; the "late fall 2026" window elapsed in full. The live tier-3 ceiling stays **Nemotron 3 Ultra 550B** (AA Intelligence Index ~48, below DeepSeek V4 Pro and the new GLM-5.2) — so the "ceiling rising" read stays **projected, not imminent**, and the cost-spine math is unchanged. See [[concepts/tiered-inference]] §"Nemotron 4 status re-check (2026-12-07)".
+
+No layer's *architecture* changed; the four-layer thesis holds and its evidence is re-dated to 2026-12. The three §14 open items are now all **resolved** (two passed-on-schedule, one shipped); the next-pass watch items are whether any national EU enforcement action lands on an unmarked-GenAI deployer post-cliff, and Nemotron 4's actual ship/size.
+
 ## See also
 
 - [[synthesis/spacesharks-mission-desk-hackathon-plan]] — canonical Mission Desk plan; this synthesis is the trust-architecture companion
