@@ -142,4 +142,4 @@ This formula should be iterated on once real scan data flows. Suggested future r
 
 ---
 
-*Scan artifact: [[../agents/outputs/scan-2026-12-08.json]] (stub)*
+*Scan artifact: `agents/outputs/scan-2026-12-08.json` (stub — gitignored, not in wiki)*
