@@ -7,7 +7,7 @@ tags: [leo, space, data-center, ai, us, starship, megaconstellation, xai, odc]
 
 ## Basic Information
 
-The **"SpaceX Orbital Data Center System"** is an NGSO satellite system SpaceX proposed to the US **FCC on 2026-01-30**: a constellation of **up to one million satellites** carrying compute payloads in Low Earth Orbit, to be filled by Starship-class heavy lift. The FCC **Space Bureau accepted the application for filing on 2026-02-04 (DA-26-113)**. It is the single largest declared [[concepts/orbital-data-center]] program by satellite count — roughly an order of magnitude beyond [[entities/ada-space]]'s 2,800-satellite target and [[entities/starcloud]]'s ~88,000-satellite paper runway — and it reframes the **US** column of the six-region map ([[synthesis/orbital-data-center-six-region]]) from "capability per node" alone to *also* a hyperscale-scale bet.
+The **"SpaceX Orbital Data Center System"** is an NGSO satellite system SpaceX proposed to the US **FCC on 2026-01-30**: a constellation of **up to one million satellites** carrying compute payloads in Low Earth Orbit, to be filled by Starship-class heavy lift. The FCC **Space Bureau accepted the application for filing on 2026-02-04 (DA-26-113)** and, on **2026-11-25, conditionally GRANTED it (Space Bureau order DA 26-1273)** — up to 1M satellites across **six shells 500–1,002 km** (narrowed from the filed 500–2,000 km ceiling), radiofrequency use limited to backup TT&C (optical inter-satellite links as the primary path), a 15-year term from first launch with a **first-satellite-by-2033-11-25** milestone (then 100k/2035, 500k/2038, 1M/2040), and satellite disposal **above 600 km deferred** pending a final debris plan; the order **denied the petitions-to-deny of Amazon's Kuiper Systems, Viasat and the American Astronomical Society** (grant surfaced 2026-12-09 during the FCC-IBFS deepening pass — fuller cross-cluster context in [[synthesis/fcc-ibfs-filings-coordination]] and [[concepts/processing-round]]). It is the single largest declared [[concepts/orbital-data-center]] program by satellite count — roughly an order of magnitude beyond [[entities/ada-space]]'s 2,800-satellite target and [[entities/starcloud]]'s ~88,000-satellite paper runway — and it reframes the **US** column of the six-region map ([[synthesis/orbital-data-center-six-region]]) from "capability per node" alone to *also* a hyperscale-scale bet.
 
 ## Filing Specifications (as reported)
 
@@ -20,6 +20,7 @@ The **"SpaceX Orbital Data Center System"** is an NGSO satellite system SpaceX p
 | Stated compute scaling | SpaceX estimate: launching **~1 million tonnes/yr** of satellites → **~100 GW/yr of AI compute capacity** added |
 | FCC filed | **2026-01-30** |
 | FCC accepted for filing | **2026-02-04** (Space Bureau, DA-26-113) |
+| FCC conditionally granted | **2026-11-25** (Space Bureau order **DA 26-1273**) — 6 shells 500–1,002 km; first sat by 2033-11-25; RF backup-only (optical primary); disposal >600 km deferred; Kuiper/Viasat/AAS petitions denied |
 
 Sources (WebFetch proxy-blocked 403; corroborated across ≥2 independently-named outlets via search): [SpaceNews](https://spacenews.com/spacex-files-plans-for-million-satellite-orbital-data-center-constellation/), [FCC — SB Accepts SpaceX ODC Application](https://www.fcc.gov/document/sb-accepts-filing-spacexs-application-orbital-data-centers), [SatNews (2026-01-31)](https://satnews.com/2026/01/31/spacex-files-fcc-application-for-million-satellite-orbital-data-center/), [DCD](https://www.datacenterdynamics.com/en/news/spacex-files-for-million-satellite-orbital-ai-data-center-megaconstellation/) (accessed 2026-07-20).
 
@@ -50,7 +51,7 @@ Before this filing the US read was "capability per node, VC-funded" ([[entities/
 
 Two honest caveats keep the read evidence-led:
 
-1. **A filing is not flown hardware.** As of mid-2026 SpaceX has **no compute node in orbit** under this system — the 1M-satellite number is an FCC *spectrum/orbital* filing (accepted for review, not granted), the paper-runway analogue of Starcloud's ~88k filing, not a deployed constellation. Contrast the US actors that already have GPUs computing in LEO ([[entities/starcloud]], [[entities/axiom-space]]).
+1. **An authorization is not flown hardware.** As of late 2026 SpaceX has **no compute node in orbit** under this system — the 1M-satellite number is now an FCC *spectrum/orbital* **authorization** (conditionally **granted 2026-11-25, DA 26-1273**, superseding the earlier "accepted for review, not granted" read) but still **not deployed hardware**: the first-satellite milestone is **2033-11-25**, and disposal above 600 km remains deferred pending a debris plan. It is the paper-runway-now-licensed analogue of Starcloud's ~88k filing, not a flown constellation. Contrast the US actors that already have GPUs computing in LEO ([[entities/starcloud]], [[entities/axiom-space]]).
 2. **The binding constraint is unchanged.** 100 GW of orbital compute implies rejecting ~100 GW of waste heat off finite radiators as σT⁴ — the same ceiling that bounds every entry on [[concepts/orbital-data-center]]. A million-satellite filing does not repeal thermodynamics; it restates the [[synthesis/orbital-data-center-six-region]] heat-rejection question at the largest scale yet proposed.
 
 ## Related Concepts
@@ -58,6 +59,7 @@ Two honest caveats keep the read evidence-led:
 - [[concepts/orbital-data-center]]
 - [[concepts/leo-value-chain]]
 - [[concepts/cots-gpu-radiation-risk]]
+- [[concepts/processing-round]] — the FCC round mechanism this and the Gen3 LOA sit within; the DA 26-1273 grant is tracked there
 
 ## Related Entities
 
@@ -67,6 +69,7 @@ Two honest caveats keep the read evidence-led:
 
 - [[synthesis/orbital-data-center-six-region]]
 - [[synthesis/leo-taiwan-odc-gap]]
+- [[synthesis/fcc-ibfs-filings-coordination]] — the US satellite-filing/interference-coordination substrate; carries the DA 26-1273 grant + Gen3-round context
 
 ## Related Sources
 
