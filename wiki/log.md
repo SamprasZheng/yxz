@@ -3255,3 +3255,5 @@ Facts verified + sources (WebFetch egress was restricted to WebSearch this env �
 **Egress note:** direct page-fetch (WebFetch) DNS/egress-blocked this run (signicat.com / eidas-pro.com / developers.polkadot.com all ENOTFOUND); all facts corroborated via multiple WebSearch index summaries citing the canonical primary/tracker sources by URL — same fallback prior passes used. Owner may wish to allow signicat.com + eidas-pro.com + developers.polkadot.com + bundesregierung.de for primary reads.
 **PUBLIC-repo guardrail honored:** all content general/citable civic-tech + digital-identity + governance facts — no personal/financial/private data, no $hark/finance sourcing.
 **Lane:** no other-agent namespaces (daily-trader-*/kol-digest-*/maintenance-*) or agents//.claude//.github//my-website/src touched. **Lint:** `yarn lint:wiki` passed (216 pages).
+
+2026-12-12 UTC — daily-trader: first stub run; trader pipeline missing + yfinance egress blocked (403 proxy); watchlist seeded (15 tickers); FOM formula defined; scan artifact agents/outputs/scan-2026-12-12.json; blockers documented in synthesis/daily-trader-2026-12-12.md
