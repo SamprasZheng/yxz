@@ -19,9 +19,12 @@ This is the practical distinction the 100-year "portability vs capture" fork now
 |---|---|---|
 | Tool invocation | **Yes** — MCP (AAIF, 2025-12) | converged |
 | Inter-agent messaging | **Yes** — A2A (AAIF, 2026-08-17) | converged |
+| Gateway / egress | **Yes** — [[concepts/agentgateway|agentgateway]] (AAIF, 2026-06-04) | standardized |
 | Sandbox / isolation | **Yes** — [[concepts/opensandbox|OpenSandbox]] (AAIF, 2026-10-22) | newly standardized |
 | **Skills** (reusable capabilities) | **Yes** — **Agent Skills (AAIF, 2026-10-22)** | newly standardized |
-| **Per-user memory** (cross-session recall) | **No** | the remaining capture surface |
+| **Per-user memory** (cross-session recall) | **No adopted standard; none in AAIF** | the remaining capture surface — only *nascent* motion (W3C AI-Agent-Memory-Interop CG, charter v1.1 2026-11-23; IETF PAMSPEC I-D, Jul 2026, non-standard) |
+
+> **Update (2026-12-14).** With [[concepts/agentgateway|agentgateway]] (gateway/egress) added to the table above, **every runtime sub-layer except per-user memory now has an AAIF-governed project.** The memory half is no longer wholly untouched — a W3C Community Group and an individual IETF Internet-Draft have begun — but neither is adopted, neither is under AAIF, and both are years behind the protocol/skill/sandbox/gateway layers. So the "portability vs capture" fork now turns on this single layer: accumulated per-user *memory* is the one place lock-in can still durably accrete.
 
 ## Relation to the owner's stack
 
