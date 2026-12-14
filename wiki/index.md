@@ -61,6 +61,7 @@ type: index
 - [[sources/hsieh-xband-leo-transmitter-2020]] — NCTU X-band Zero-IF LEO transmitter thesis: calibration, SEM, BIST, XT-144 subsystem context
 - [[sources/thesis-aesa-modules-zheng-2021]] — Source stub for XT-144 / AESA module thesis context; stabilizes existing backlinks to the full system source
 - [[sources/hybrid-xband-phased-array-icase-2020]] — Source stub for hybrid X-band phased-array design context; stabilizes RF phased-array integration backlinks
+- [[sources/kol-digest-2026-12-14]] — KOL + keyword daily digest 2026-12-14: Claude Fable 5.2/Duet global launch, Anthropic misalignment risk raised to "low", GPT-6.3 Astra, Nemotron 4 Super preview, Polkadot Android messaging app, OpenClaw Gemini integration (0 KOLs, 11 keywords, ~40 items)
 
 ## Entities
 
