@@ -1,0 +1,22 @@
+{
+  "run_date": "2026-12-10",
+  "status": "BLOCKED",
+  "blockers": [
+    {
+      "id": "missing-trader-pipeline",
+      "description": "agents/src/trader/ does not exist in this repository. Only the Firefly orbital-data-center pipeline exists under agents/src/firefly/. The trader CLI, orchestrator, schemas, and tools referenced by the scheduled task have not been built yet.",
+      "severity": "critical"
+    },
+    {
+      "id": "yfinance-proxy-403",
+      "description": "Yahoo Finance (query2.finance.yahoo.com, guce.yahoo.com) is blocked by the remote environment's network policy (agent proxy returns HTTP 403). Live price data could not be fetched for any ticker. Retry with a network policy that allows yahoo.com, or switch to an alternative data source (Alpha Vantage, Polygon.io, etc.).",
+      "severity": "critical"
+    }
+  ],
+  "watchlist_seed": ["NVDA", "AAPL", "TSLA", "MSFT", "AMD", "GOOGL", "META", "AMZN"],
+  "prior_recommendations": null,
+  "backtest_result": null,
+  "scan_result": null,
+  "fom_table": null,
+  "note": "First run — no prior daily-trader-*.md found. Stub report only. Resolve blockers above to enable a live scan."
+}
