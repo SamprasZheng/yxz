@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "mode": "STUB — OFFLINE (blocker: Yahoo Finance proxy 403 in remote execution env; yfinance curl_cffi tunnel refused on all tickers)",
+  "blocker": "yfinance failed for all 8 tickers: CONNECT tunnel returned 403 from proxy for fc.yahoo.com. No live price data available.",
+  "trader_pipeline_status": "agents/src/trader/ does not exist — only Firefly pipeline present. Scan ran as direct-yfinance stub.",
+  "watchlist_seed": ["NVDA", "AAPL", "TSLA", "MSFT", "AMD", "GOOGL", "META", "AMZN"],
+  "tickers": {},
+  "ranked": [],
+  "tier1": [],
+  "tier2": [],
+  "backtest": {
+    "note": "No prior daily-trader-*.md found. First run. No backtest possible.",
+    "hit_rate": null,
+    "mean_realized_return": null
+  },
+  "fom_formula": "FOM = 0.4 * confidence + 0.3 * normalized_sizing_sigma + 0.2 * recent_hit_rate + 0.1 * news_momentum (each component normalized to [0,1])",
+  "action_required": "Unblock Yahoo Finance / yfinance in remote env network policy, or switch to an alternative market data source (Alpha Vantage, Polygon.io, Twelve Data) that is reachable through the proxy."
+}
