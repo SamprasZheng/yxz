@@ -19,7 +19,7 @@ NVIDIA is the **single upstream node beneath every technical domain in this wiki
 NVIDIA touches multiple domains in this knowledge base:
 
 - **AI / agents** — [[concepts/nemotron]] is NVIDIA's open reasoning model family; [build.nvidia.com](https://build.nvidia.com) hosts free-tier NIM endpoints used for the GTC Taipei 2026 hackathon
-- **Space computing** — H100 carried on Starcloud-1 ([[entities/starcloud]]) is the first GPU to train an LLM in orbit
+- **Space computing** — H100 carried on Starcloud-1 ([[entities/starcloud]]) is the first GPU to train an LLM in orbit; on **2026-12-01 (GTC Washington) NVIDIA launched a dedicated space line — the Vera Rubin NVL72 "Space Computing" platform** (Kyber Galaxy infra, 72 Rubin GPUs + 36 Vera CPUs/rack, radiation-hardened, ~⅓ the terrestrial NVL72 volume) co-designed with [[entities/spacex-orbital-data-center|SpaceX]] for its Starmind AI1 satellites (LEO use 2027); groundwork = the Space-1 Vera Rubin Module (2026-03-16, Rubin GPU claimed ~25× H100 for space inference) — see [[synthesis/orbital-data-center-six-region]]
 - **Radiation reliability** — Aitech S-A2300 (NVIDIA **Orin** module) passed TID test May 2025 at 10 krad bare / 20 krad with Al shielding; H100 ECC covers HBM3 + caches but offers no TID/SEL protection — see [[concepts/cots-gpu-radiation-risk]]
 - **Agentic stack** — NIM + NeMo + Nemotron + AI Blueprints positioned as full-stack alternative to OpenAI/Anthropic for self-hosted agents
 

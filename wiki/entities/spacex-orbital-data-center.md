@@ -30,7 +30,7 @@ The million-satellite filing named no spacecraft; on **2026-06-09** Musk/SpaceX 
 
 | Item | Value |
 |---|---|
-| Compute power | **~120 kW average / 150 kW peak** (SpaceX likens it to a rack of NVIDIA **GB300** GPUs) |
+| Compute power | **~120 kW average / 150 kW peak** (originally likened to a rack of NVIDIA **GB300** GPUs; **now a named platform — NVIDIA Vera Rubin NVL72 "Space Computing"/Kyber, revealed 2026-12-01**, see below) |
 | Solar array | **~70 m tip-to-tip** wingspan; **~20 m** tall when deployed |
 | Attitude | **"blade" posture edge-on to the Sun** — minimises absorbed flux, maximises radiator view to cold space |
 | Heat rejection | **double-sided deployable liquid-cooling radiators, ~110 m² per satellite, ~1,400 W/m² cooling density** |
@@ -38,6 +38,20 @@ The million-satellite filing named no spacecraft; on **2026-06-09** Musk/SpaceX 
 | Orbit / first launch | sun-synchronous; **first AI1 satellites targeted 2027** |
 
 Sources (WebFetch proxy-blocked; corroborated across ≥2 independently-named outlets via search): [Tom's Hardware](https://www.tomshardware.com/tech-industry/spacex-details-its-ai1-compute-satellite), [Quartz (2026-06-10)](https://qz.com/spacex-ai1-satellite-orbital-data-center-ipo-061026), [Light Reading](https://www.lightreading.com/data-centers/musk-magic-not-needed-for-spacex-s-orbital-ai-data-center-plan), [DCD](https://www.datacenterdynamics.com/en/news/spacex-ipo-musks-firm-set-to-launch-first-orbital-data-center-ai1-satellites-in-2027-will-put-compute-on-starlink-craft/) (accessed 2026-09-28).
+
+## The NVIDIA compute platform behind AI1 (2026-12-01)
+
+The AI1 reveal (2026-06) described the compute only by analogy ("a rack of GB300s"). On **2026-12-01, at GTC Washington, D.C., NVIDIA put a name and a product line on it**: the **Vera Rubin NVL72 "Space Computing" platform**, announced *in partnership with SpaceX* and destined for the **Starmind** (AI1) constellation.
+
+| Item | Detail |
+|---|---|
+| Platform | **NVIDIA Vera Rubin NVL72 "Space Computing"**, built on **Kyber Galaxy** infrastructure |
+| Per-rack config | **72 NVIDIA Rubin GPUs + 36 NVIDIA Vera CPUs** on NVLink |
+| Space adaptations | **Radiation-hardened**; packed into **~⅓ the volume** of the terrestrial NVL72; 100% solar-powered in LEO, liquid-cooling loops + deployable radiators |
+| Groundwork | **Space-1 Vera Rubin Module** (2026-03-16) — SWaP-constrained module; NVIDIA claims its Rubin GPU delivers **~25× an H100** for space-based inference |
+| Timeline | LEO AI data-center use targeted **2027**; deployment details otherwise undisclosed |
+
+This matters for three reasons. First, it **supersedes the vague GB300 likeness** with an actual space-rated silicon platform, so the AI1/Starmind bet is now a *vendor-backed product*, not a one-off SpaceX design. Second, it tightens the vertical-integration story on the US column of [[synthesis/orbital-data-center-six-region]]: SpaceX would own *launch* + the *model tenant* (xAI/Anthropic) **and** now ride NVIDIA's dedicated space-compute line — versus [[entities/google-suncatcher]], which flies Google's *own* TPUs. Third, the radiation-hardening + ~⅓-volume packaging restate (they do not resolve) the [[concepts/cots-gpu-radiation-risk]] / σT⁴ constraints at the largest proposed scale. Corroborated across ≥2 independently-named outlets ([NVIDIA newsroom](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform), [HPCwire](https://www.hpcwire.com/off-the-wire/nvidia-launches-vera-rubin-nvl72-space-computing-platform/), [WCCFtech](https://wccftech.com/nvidias-radiation-hardened-kyber-space-platform-packs-a-vera-rubin-nvl72-into-one-third-the-space-of-its-terrestrial-counterpart-for-spacexs-satellites/), [HotHardware](https://hothardware.com/news/nvidia-and-spacex-team-up-to-send-vera-rubin-ai-supercomputers-to-space), Interesting Engineering); WebFetch proxy-blocked, read via search snippets.
 
 **Why the radiator numbers matter (the σT⁴ thesis made numeric).** The whole six-region read turns on heat rejection, not power, being the binding constraint ([[concepts/orbital-data-center]], [[synthesis/orbital-data-center-six-region]]). AI1 is the first design to quantify it at scale: **~110 m² of deployable radiator to shed ~120 kW** implies rejecting roughly **~1.1 kW per m²** of *radiator* — right at the ~1,400 W/m² cooling-density claim — and the **~110 m² radiator vs the ~70 m array** confirms the cluster's prediction that at gigawatt-class scale **radiator structures rival or exceed the solar arrays**. The **blade-to-sun posture** and **liquid-loop-to-deployable-panel** architecture are the physical expression of "lead with radiator geometry, not FLOPS." A million such nodes at ~120 kW each is the arithmetic path to the filing's ~100 GW/yr claim — and the arithmetic that keeps σT⁴, not energy, the 100-year ceiling.
 
