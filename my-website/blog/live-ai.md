@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-18
+
+- Market/Sentiment stance: **neutral** (score 0)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-18T01:36:53.846Z
+
+Key web signals:
+- [ServiceNow releases open-source Craft Sharing Protocol - Portal ERP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWDhJRlVram5Ra2F3VTRCMkNYcjA3cHlqc0tkaEpkMHVkb25GUjUyRmp3bVpuSmRvWlFnQ3ctVFJTcXU4NlNIejV6S2U2VTFMVk0xLWRJck8wOXNNdndHM2preFp0RDI5OVB0dTNHM3VDeThRTE1Bc0JIbTVKY1VtbFV1bUZHTXQ0?oc=5)
+- [MCP Associate Certification: A Governance Signal, Not a Guarantee - Cloud Security Alliance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1diaEdYTThDNV9vd2VzTERrd3U5MmlyUzZVMmkxaVRQZ1NxS0NadzJXVm9FQmdXRXpmblcxaGFJTGwwSXNSZnpDQ2k2RlpMQUttZWN1WWgzTzdMUC0wbjNRTlQ3eXVhekx2RnFTdXg2UUItRGdEdlFSTmY4YUtYQ25abWNEMTRKODZCemFsY1JEVGE2LXZVNDZEelIxcDdHOGhEM1hFczRreTJtdnc?oc=5)
+- [Model Context Protocol: Standardizing AI Data Integration for Financial Markets - Nasdaq](https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5)
+- [ServiceNow releases open-source Craft Sharing Protocol that enables enterprises to get smarter as their people and AI agents solve problems - ServiceNow](https://news.google.com/rss/articles/CBMitwJBVV95cUxNekhLM2hCY3BZZ052Wk13UTR4S3N1T2NqdEhBM0loSFI1bXlqZ3VZU2l3WWthNTlrbmlpZDJpRFhhZTk4YUNLaFlQMVg2RTdqMEZhMVpxS0tMSjdZdkRfN0VTWGl4NWFGcUgtTjRIa0pQZlc1Nnp1cTJBOXdVbjhKM1FIVW5Od2VkdzB0Nk9YYlpPb2xIOUxRV1JxU3h6eGcxN0NNR0dyaDNvSUpVRkpMbVNXcFVkNnJPWHpRb2RFWkNjLWVGbXRDN0otVjVIVFpNNHllSTdOdHhBa1BuWGtGcUZ5TzNhajFUQUxJUGNjWjBzMTJiWmk4a2dQM2hRVk5SWFppWmcxRF81ZUJuQzFSRUhQNDZFQVktZkpZaE9UamlRd1NZQ1BET0ZBb0JlSWROSThFUWVGaw?oc=5)
+- [Pinterest Deploys Production-Scale Model Context Protocol Ecosystem for AI Agent Workflows - infoq.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE85amdNZ1R2cEpJYm1PNmhSQ0RoWDd0dWpQaU43elZRMXo4dGJaeUNrQ1ZPem1nVm9BUDhSSEhHQXNVUHNGcm9QOWtBQmU4cWREM0dqZk9sRm1wZ1Z4QW42Z2MtYzRvQml2ZHNz?oc=5)
+- [From requirements to verification: IBM Engineering AI Hub 1.4 helps accelerate engineering productivity with AI - IBM](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5VNlE1QnRFZ0NFVGpDVzVzTGRzS0ZoQzVzcHFzaXQtOFZSQlJURTJ1TFZGd3lzdDg1TDg2bXVEMFZaYWRvbmthQzZBLXVjVGdrY0QtZXN5cVhPeUphd19aNWhUSE55MGJkbmw1WFVZcUtGN2Q4cktWZ2NRb0k2NjZZT04wN1Q1djZYRVBEby1OLVFoZTl1VUl4RDE?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((MCP OR model context protocol OR applied AI engineering) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(MCP%20OR%20model%20context%20protocol%20OR%20applied%20AI%20engineering)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-17
 
 - Market/Sentiment stance: **neutral** (score -1)
@@ -237,27 +258,6 @@ Key web signals:
 - [Pinterest Deploys Production-Scale Model Context Protocol Ecosystem for AI Agent Workflows - infoq.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE85amdNZ1R2cEpJYm1PNmhSQ0RoWDd0dWpQaU43elZRMXo4dGJaeUNrQ1ZPem1nVm9BUDhSSEhHQXNVUHNGcm9QOWtBQmU4cWREM0dqZk9sRm1wZ1Z4QW42Z2MtYzRvQml2ZHNz?oc=5)
 - [MCP Security Crisis: Systemic Design Flaws in AI Agent Infrastructure - Cloud Security Alliance (CSA)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORThIRGlwUGk0dDRHcjNBakZkYjhYUjlDODltNVh6UjIwdTBMNGx3eHQ1bFNuak9Wem9Zd3V5b09JS21sclNJZnRrX3pzNThfQk55MWprU3ZRMEgzUEQ1YXdwMjN6aFRJUHdjVG9UUlVvNWItTjBqTW4wNmhsTnB6WEwyUjVuQ3N4Z2tVV01DVUJTUEp6YWFsS1dnNkw0aVNjRndiZkV5NnU4Zw?oc=5)
 - [Building and connecting a production-ready ecommerce MCP server using Amazon Bedrock AgentCore and Mistral AI Studio - Amazon Web Services (AWS)](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT2RLa081U3VkYjJKSlU4WjBJNVo0U0lWM05ELXdRczJCanJwWXdCSmZ4dzhuYVZaSWFWV09Sbk9yZ3R3XzM4WW5IRFFQcEU5ZVZyWWtlcExWZUxBQ2RmdXdLbG93U2JRWDY1aU1zVjBFNHl1cnFybDIyTC0xMG80WjRWQmgtTDBpRTRGczlqS2JLVzU0OE9hc2NBRWlKcy1Wa2QwRTYyajZaa2stY0cxRUFITU5Cb3NSX2VVNXRBUmNVV0QtSlQ2MlNqQ0JUeFlSYUlMQVBNOE9mTjhoc3F0YVYwdzRDcGxldGt4UmhaTkNXZFFpbHc?oc=5)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((MCP OR model context protocol OR applied AI engineering) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(MCP%20OR%20model%20context%20protocol%20OR%20applied%20AI%20engineering)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-12-06
-
-- Market/Sentiment stance: **neutral** (score 0)
-- Web signals collected: 10
-- Social-search signals collected: 0
-- Updated at: 2026-12-06T03:21:49.316Z
-
-Key web signals:
-- [How to become an AI engineer: 5 must-have skills and the online courses from universities that teach them - Forbes India](https://news.google.com/rss/articles/CBMihAJBVV95cUxNVThVX2hrZVBGZi1lc2dYZlBqMTBtS2dORnFydEt1a3hxZVJKWTZGNXgxZWJkT183TFNxWkJ2ZVFWZ00ybng0SnZuTVhCTDF5NHBOS1diZjZQU3VRRlFHTUUxMmp4SUtvZXhFQUFMbzFXbU1YUzdOUmI5NzNBRjU4VW1PSDU0cVo4NW9aaUNmX0l6ci1PdUpDdkN2YTRlV3hBUGw1RjdmZjJnYWNOWGg5WWlmZHh0OWwtNlVtc3ZzQ1JNTF9jUVQ4bVptZXBoV0R4c2dXRDVBOFRHRVRWc2g2dnNQbWlRUDZRYTFxQnVVZThoeElHclBweXkwWWM0d240UGNxVdIBhAJBVV95cUxNVThVX2hrZVBGZi1lc2dYZlBqMTBtS2dORnFydEt1a3hxZVJKWTZGNXgxZWJkT183TFNxWkJ2ZVFWZ00ybng0SnZuTVhCTDF5NHBOS1diZjZQU3VRRlFHTUUxMmp4SUtvZXhFQUFMbzFXbU1YUzdOUmI5NzNBRjU4VW1PSDU0cVo4NW9aaUNmX0l6ci1PdUpDdkN2YTRlV3hBUGw1RjdmZjJnYWNOWGg5WWlmZHh0OWwtNlVtc3ZzQ1JNTF9jUVQ4bVptZXBoV0R4c2dXRDVBOFRHRVRWc2g2dnNQbWlRUDZRYTFxQnVVZThoeElHclBweXkwWWM0d240UGNxVQ?oc=5)
-- [Model Context Protocol: Standardizing AI Data Integration for Financial Markets - Nasdaq](https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5)
-- [From requirements to verification: IBM Engineering AI Hub 1.4 helps accelerate engineering productivity with AI - IBM](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5VNlE1QnRFZ0NFVGpDVzVzTGRzS0ZoQzVzcHFzaXQtOFZSQlJURTJ1TFZGd3lzdDg1TDg2bXVEMFZaYWRvbmthQzZBLXVjVGdrY0QtZXN5cVhPeUphd19aNWhUSE55MGJkbmw1WFVZcUtGN2Q4cktWZ2NRb0k2NjZZT04wN1Q1djZYRVBEby1OLVFoZTl1VUl4RDE?oc=5)
-- [Pinterest Deploys Production-Scale Model Context Protocol Ecosystem for AI Agent Workflows - infoq.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE85amdNZ1R2cEpJYm1PNmhSQ0RoWDd0dWpQaU43elZRMXo4dGJaeUNrQ1ZPem1nVm9BUDhSSEhHQXNVUHNGcm9QOWtBQmU4cWREM0dqZk9sRm1wZ1Z4QW42Z2MtYzRvQml2ZHNz?oc=5)
-- [MCP Security Crisis: Systemic Design Flaws in AI Agent Infrastructure - Cloud Security Alliance (CSA)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORThIRGlwUGk0dDRHcjNBakZkYjhYUjlDODltNVh6UjIwdTBMNGx3eHQ1bFNuak9Wem9Zd3V5b09JS21sclNJZnRrX3pzNThfQk55MWprU3ZRMEgzUEQ1YXdwMjN6aFRJUHdjVG9UUlVvNWItTjBqTW4wNmhsTnB6WEwyUjVuQ3N4Z2tVV01DVUJTUEp6YWFsS1dnNkw0aVNjRndiZkV5NnU4Zw?oc=5)
-- [NSA Urges Stronger Security Measures for Model Context Protocol Deployments - ExecutiveGov](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc19oT0hsYmhKc1NXSTFzNXZsTEFSYzhyX2NfLUpWZFM5ZUhPMFFzNHVpNWlmbkswWVEzdGIwZGJZTHM0dlVicDdOalh2NnBvcW1pOWdRenBfZ0Mtd1lWeTEwdzU5WXZ0V2FpVDJtTG44NkpNSnNDTTA0VFVkYm9uTQ?oc=5)
 
 Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((MCP OR model context protocol OR applied AI engineering) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(MCP%20OR%20model%20context%20protocol%20OR%20applied%20AI%20engineering)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))

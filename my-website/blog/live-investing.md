@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-18
+
+- Market/Sentiment stance: **neutral** (score 1)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-18T01:36:53.846Z
+
+Key web signals:
+- [Macro Insights: Seeking Alpha Analysts Share Their Outlook For 2027 - Seeking Alpha](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRXNuTzNJSXRLU3hwTXo4X0ZTajZ4U1VTWFVKMnhpSGQtdHFoZFRSd2JJdEVmRGZQZDlZbURMV0dPWUlJcS1DVjBPTmpJaGpTSEVpUVFTZ3doekFwLU8wc2RRcnByekFoWHhiMld1dnVXMnRqclhvdE1seFdidGVOd0h2dlBUeGhCZGNaenZGYmpLLWo5VVJpd1pKOGZQRnBOMkxXbmMydE9iMGM?oc=5)
+- [S&P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal - The Economic Times](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHY0ZlBqTU5wemZiQkxBQ0xFdnRreGI0aTdtQ1djNU1wYkdRSzlhQUZwXzUwUE9uNFlFT0RVNFpwUzdUWEtwZHFteWoxT1hyclNtMUlwRXJRd1J3YkF5NzdpSVhQZE9IR1BYSkd2UnVSeDU1ck1PT2lRbUVqQUZSUWxhM3pjTW1WUWR0Q2dIUVd3NjREMWhnRnIydkJfV1c5NXF1cTdVS3cxeTBvd2h5dllWNDBwNW1GTzBXMTcxdk51dlBxLTR4NWhVeE5kMDg1NkVRatIB2gFBVV95cUxPUWFmZ2F6X2JqaGJiSzhTc1JieU5RNjhQLVVVR2t3d2JNd1VsWHQ5OFlhbjZaSWRNUkctZ29qaHRsNkZMU0JUWmdfZk90TkFzLXF6WE4tbjlNaVdveXBDTEVxcU5VaGhlaVVOVldndzBZUHpMTXgxY1U1M2JkT0VwZzZOTDhteVdaY0JKRlhxTjhqalN5bGo5Q2VHNGJ0RThWU3lkbWoxZ0lxVmhTcnVNMGdUTWhkOVVZUUQxb3ppR0hFakVNVjB5cmR6eG5JT0h1cEpQQnNSYXdRdw?oc=5)
+- [Stock Market Sleigh Ride: Inflation, Fed Uncertainty, And AI Volatility Close Out 2026 - Seeking Alpha](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1EzdnRoTDNwVGNXN1VTM2N2M3dGREVjZ1RhUDJrQklCb3d5WTVZRmw5UXhocHIzRElxMF9hZFZyLWVBdW92RWtCYlpCVTUtSWd4LVdfcEdVNVg1bk1VYjZqQnNSekdiYmtQbm9ieGYwczZUa1FNd2pHcU9nYkpQNVFJaWxYQjQyV2pmM0lKcDhpTXkwcHNGM3B4LTJCMG5LbVlsd0lWRzl6ci1UNFdPLTJhUE9qaGN4YkdJSA?oc=5)
+- [US CPI today sticky inflation and a hawkish Fed hit Stocks, Gold and Bitcoin - FXStreet](https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2lqb0FycDcxYWJLR1RiU09WQjlybTNMMlIwMUxyeFptUjZtX0tpTDVKbWJ4Rm1wcUljQndLVTgyeVRCWkRtOXo0NEFFSnhBYmVZbGlNRl9yOS1rdVhKTmVJTjhhWmEtTFdTcTZyR19YbFJuZzFkTEF5NWVJLV9LdG42d3NNOFh0TXVXQ1NsZENYaWh5U1IyM1cwbXpYWjdPRGNaYlYzS0xZdUVSbnZQd2R3ekNqZ21McGVXMnBFcw?oc=5)
+- [Why U.S. Macroeconomic Data Drives Bitcoin Price in 2026: Inflation, Interest Rates, and Liquidity Impact Explained - Bitcoin Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ1lya1lkRlFlcEJYeHNVUHNQbGtaQ2FIMEJIWFN5UEVPWklnMnNfRDIyeUFiRElnejliX0I5QnhJdTZ3VEhtNUxURjRVOEN2LVlpVVpMM0IzYnZQTjg5UmtYU21tNnJET1Jid0JfUVZucUNlbjNrOUIwTmE2THZ1V1RZeWN1V2xQM0hhcGxRZGJkSjVGZGFmMXhwWGZGSi0zeGVVVEJHckFjMXJVVUFua0xBOXEtbk1yUDBuaDlxVkI2cFFhN2huOEs0Y1haWGVrTlZoX0lmc0hFa2o3SjRkSVNWWVRfam5qVW9r?oc=5)
+- [S&P 500 ends flat as Fed signals two more rate hikes in 2027 - Invezz](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzJGWTh0cWlhYzNoaG1rekpCcGtOUVBLTWdnZzV4ek84cDVxd2JzRnJqWTJHcnB2aWdGdWViUkRXX1IwaWdVNnp1cUNiR1NpU0R4S3hLczkzWTZvRnl5NWc4elFBMmNqZXkyRlR1ZnlCbWdkdEQtMWR0RzBOYmZ0aGlzYmE1RjNpYVFOd1hyTERNRFNvWmhVNEowSmxwWjJCdkd2Tmx0QQ?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((inflation OR fed OR bitcoin OR ethereum OR SP500 OR Nasdaq) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(inflation%20OR%20fed%20OR%20bitcoin%20OR%20ethereum%20OR%20SP500%20OR%20Nasdaq)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-17
 
 - Market/Sentiment stance: **neutral** (score 1)
@@ -237,27 +258,6 @@ Key web signals:
 - [Market Quick Take - 8 June 2026 - Saxo](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWNuWVBZZDZaOVVUYnlZcDZQR1NwOE5od2tWSGJ1ZUIxbkZuVzZqN2o2VFQwWmFQdGJPSE9PdXd4bk43eUJiWkxJTnIyckFaSkFpd2tGdWJmNThlUUJXN3NnOXRtTEZva2RNaGVhS3RjaGdwbTJiNHQ3N1F0S1RXRElQa29nM1Q3Q3dPSkRB?oc=5)
 - [#canusstocksreboundafternonfarmpayrolls? Community Insights & Market Sentiment | Binance Square - Binance](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZlB1VVZUOW1sR0dlRTR6X1FUVDl3bXBqSG1UNGEzbWdtWkp2OXgyWldyZTJHMEVqT2ZUTFZ2NVhHZVltNlJMNHJUMzF0OWdSWWt3c1hCWlVGc0tSQl9teUFXYTRGLTNKeU1NeERDOFhjYllaSV9KLUlkLXJVczk2akZvTzJINXNYcjI0?oc=5)
 - [Bitcoin, Nasdaq investors are celebrating, while U.S. consumers turn gloomy. - CoinDesk](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmUwb205UGFnOC1kMnBRS1EzYUU2Q29taXdVX3k5Mld5VjZvTnpHV3RzSU0zak9nWENuOElGdThTX3VCZjRsVGFmblNJWmpoR3U1TGZieDFkRTV4eFotc0hVczZoYl81WE9yN3ZZYnBybDkteFo4XzJqaTRtSnExRWE2Uzk1d1o5Q0tOSXlpM3RLVlZKNHdnS1NId3R3UUljdGhrdmhUQXFnMzZjbUhVRkRoRGRnSGxmSVE?oc=5)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((inflation OR fed OR bitcoin OR ethereum OR SP500 OR Nasdaq) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(inflation%20OR%20fed%20OR%20bitcoin%20OR%20ethereum%20OR%20SP500%20OR%20Nasdaq)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-12-06
-
-- Market/Sentiment stance: **neutral** (score 3)
-- Web signals collected: 10
-- Social-search signals collected: 0
-- Updated at: 2026-12-06T03:21:49.316Z
-
-Key web signals:
-- [Cryptocurrency Winter: 5 Ways to Prepare for the Next Bull Market - WEEX](https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmJ6eHlweGJOZzgwN25kc29IYWE3dTVGSEZ1N1pNcC00ck9pYkJ3MHpncGoybUJfRHBONk1rMEF4bUtTbzV0VlZldmxjeHp5c1Rjc2FxM1JFcnFVVlNnUHpiWDVHVmZMMjlWOW9hUUw0Qm5CejZqb243XzUzQkJRTmdBaVRseTVaSjB6TXNaMm5JWWx6SjdYS1JnSHNhVFRIUFZ4dUFYQ1htODFURUtya1pHeEx1ZWZtNEl3ajhWMA?oc=5)
-- [Why U.S. Macroeconomic Data Drives Bitcoin Price in 2026: Inflation, Interest Rates, and Liquidity Impact Explained - Bitcoin Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ1lya1lkRlFlcEJYeHNVUHNQbGtaQ2FIMEJIWFN5UEVPWklnMnNfRDIyeUFiRElnejliX0I5QnhJdTZ3VEhtNUxURjRVOEN2LVlpVVpMM0IzYnZQTjg5UmtYU21tNnJET1Jid0JfUVZucUNlbjNrOUIwTmE2THZ1V1RZeWN1V2xQM0hhcGxRZGJkSjVGZGFmMXhwWGZGSi0zeGVVVEJHckFjMXJVVUFua0xBOXEtbk1yUDBuaDlxVkI2cFFhN2huOEs0Y1haWGVrTlZoX0lmc0hFa2o3SjRkSVNWWVRfam5qVW9r?oc=5)
-- [Ethereum Price Forecast: ETH stays below $2,000, pressured by inflation and AI decline - FXStreet](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdjQ1OU1EZkxHNzl0WXkzZzB5QmpaQWo2cWxQRnpqNzJPOHpUUHhRNTNNMjRTMUloTFlyYkE3YlR1MjZkVUlEU28wT1ZQOGZiOWttdW9WT0xsR0lEZTZKNzZBclMtQjlqM0VxVW9aNmJSRkppVmNrRXZ5RFFwZ1ZaWHZGb0VuanBUT3lsN1pqcHhRSVNJekpxcmxUTkU1Tng2Q05aeHlkWm1EMXF4NE9WeFJBQm9PY0xGYUdYeHBvYWthOXh2TXZWajFmX18tZWRBVnpnaURHRDMwUWc?oc=5)
-- [Bitcoin, Nasdaq investors are celebrating, while U.S. consumers turn gloomy. - CoinDesk](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmUwb205UGFnOC1kMnBRS1EzYUU2Q29taXdVX3k5Mld5VjZvTnpHV3RzSU0zak9nWENuOElGdThTX3VCZjRsVGFmblNJWmpoR3U1TGZieDFkRTV4eFotc0hVczZoYl81WE9yN3ZZYnBybDkteFo4XzJqaTRtSnExRWE2Uzk1d1o5Q0tOSXlpM3RLVlZKNHdnS1NId3R3UUljdGhrdmhUQXFnMzZjbUhVRkRoRGRnSGxmSVE?oc=5)
-- [The BTC price is outperforming Nasdaq, S&P 500 and correlating with gold just when it matters: Crypto Daily - CoinDesk](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOXFVQWY0ZVY5YkEwQ3I4OFBaM0FjMVdHVU9yYy1RYk9UV25wN0F4Vkd0NkJmZkF2QVd3QjJwUDd5NW1QOHVCVjVyNURyMjNRQ0NYLUo5Vy0wMTBJMUZUWWtFZnY5MnRWMmdEYzhmMVJieko3ejAyQ2IteGY2VzhhNzVWZVlRVUplT1lfV1RTbW9ZVDQzNGlCT0Jvb19hb1Y5X2U0WDJsY0t6cnRwajVyVkZSMGJPVHc0OXBpVktBLWxLZ1MtT1VFR2x3?oc=5)
-- [Layer-2 and DeFi tokens lead broad crypto advance: Crypto Markets Today - CoinDesk](https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGYyVHhZTEVDMVlQM3JxZC1Dd0JPeTJxaGVXczBmQTRoMXRXZlFsaGdQc2VsRDNoNy0xUUY2SG9VRmpLQXJpN1BfdWVzS2FqZUFKYXl4cE5IQjZ5R091akFfU0h1RkRKM2dreHA5am9yM0JLYm80SkhQcmRGdUNycmVJRndYYzExU0l4T0FJRUh1b3pGNVJnLVNHZ1FmMVBBdTctRUl5ZGEtYkR6ZFF4VkFQVlE3QTZIczdMZzlSSQ?oc=5)
 
 Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((inflation OR fed OR bitcoin OR ethereum OR SP500 OR Nasdaq) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(inflation%20OR%20fed%20OR%20bitcoin%20OR%20ethereum%20OR%20SP500%20OR%20Nasdaq)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
