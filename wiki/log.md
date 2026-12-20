@@ -3410,3 +3410,5 @@ Facts verified + sources (WebFetch egress was restricted to WebSearch this env �
 **Egress note:** www.airandspaceforces.com, breakingdefense.com, www.ssc.spaceforce.mil fail DNS (ENOTFOUND) in this session and must be allowed in network settings for direct primary reads — all facts corroborated across WebSearch index summaries of ≥2 (mostly ≥4–6) independently-named outlets each (Andromeda ceiling: Breaking Defense + Aviation Week + Meritalk + Intelligence Community News + Air & Space Forces + SatNews; China venue: SCMP + The Star + Xenospectrum + AI Weekly) per this cluster's standing practice.
 **PUBLIC-repo guardrail honored:** all content general/citable public defense-contract + space-industry press — no personal/financial/private data, no $hark/finance sourcing.
 **Lane:** no other-agent namespaces (daily-trader-*/kol-digest-*/maintenance-*) or agents//.claude//.github//my-website/src touched. **Lint:** `yarn lint:wiki` passed (218 pages).
+
+## [2026-12-20] ingest | kol-digest — daily sweep: 0 KOLs (list empty), 11 keywords, 29 items listed (none confirmed within 24h; heartbeat). Page: [[sources/kol-digest-2026-12-20]].
