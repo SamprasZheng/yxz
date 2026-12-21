@@ -8,6 +8,7 @@ type: index
 
 - [[sources/polkasharks-ep1-polkadot-intro]] — Polkadot Decoded EP1: Polkadot intro, architecture, JAM/ETF/Pay preview (2024-08-26)
 - [[sources/polkasharks-ep3-hydration]] — Polkadot Decoded EP3: Hydration Omnipool DAMM, APY mechanics, liquidity bootstrapping (2024-09-02)
+- [[sources/kol-digest-2026-12-21]] — KOL + keyword daily digest 2026-12-21 (KOL list empty; 11 keywords, ~50 items)
 - [[sources/polkasharks-ep4-mythical-games]] — Polkadot Decoded EP4: Mythical Games migration to Polkadot, MYTH token, Nitro Nation/NFL Rivals (2024-09-09)
 - [[sources/polkasharks-ep5-peaq-depin]] — Polkadot Decoded EP5: peaq DePIN Layer 1 for IoT/RWA on Polkadot; $PEAQ token (2024-09-09)
 - [[sources/polkasharks-ep6-agile-coretime]] — Polkadot Decoded EP6: Agile Coretime 3-mode system, Polkadot 2.0 foundation (2024-09-23)
