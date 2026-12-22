@@ -85,7 +85,19 @@ The read (the pass's load-bearing datapoint): the Q3 margin jump is **caused by 
 
 The read: October's +31.9% YoY (on top of the Q3 record) shows the AI-optical + LEO-RF demand vector carrying into Q4 even as handset-GaAs enters its seasonal trough — the mix-shift (infra + optical > half of revenue) is now what *sets the floor*. The guided Q4 QoQ deceleration to low-single-digit growth is seasonal, not demand-driven; the ~37–39% GM guide says the cluster-defining margin step-up (§ above) holds into year-end rather than reverting. This fourth straight record month is the strongest single-name confirmation in the phased-array cluster that the twin ODC/AI-optical + LEO vector is a *sustained* pull on Taiwan's compound-semi foundry tier, not a one-quarter spike.
 
-> **Open re-check (as of 2026-12-05):** the **November-2026 monthly print** (Taiwan monthly-revenue cadence ~5th–10th of the following month) was **not yet published** at this pass. Watch for whether it holds the fourth-record level (would be a *fifth* straight record month) or confirms the guided seasonal QoQ softening into year-end (歲末歲修 + handset-PA trough). Next deepen pass of this cluster should resolve both the Nov + Dec monthly prints against the Q4 法說 (late-Jan-2027) actuals.
+### November print — a **fifth** straight record; the guided seasonal softening did NOT arrive (verified 2026-12-22)
+
+The 2026-12-05 open re-check (whether Nov holds the fourth-record level = a *fifth* straight record, or confirms the guided seasonal QoQ softening) is now **resolved — it is a fifth straight record, and the softening did *not* arrive at the top line**:
+
+| Metric | Value | Source |
+|---|---|---|
+| Nov-2026 revenue | **NT$2.104 B** (NT$21.04 億), **+2.33% MoM / +29.85% YoY** — a **fifth consecutive** record-trajectory month (Jul 18.92 → Aug 19.37 → Sep 20.30 → Oct 20.56 → **Nov 21.04**); the **highest single month since Dec-2021** (NT$23.43 億) | [TechNews 財報快訊 2026-12-04](https://finance.technews.tw/2026/12/04/win-3105-202611-financial-report/) / [pocket.tw 2026-12](https://www.pocket.tw/school/articles/article-mxe6pmn4/) |
+| 11M-2026 cumulative | **NT$19.867 B** (NT$198.67 億), **+32.24% YoY** | TechNews / [winvest 2026-12](https://winvest.tw/en/News/Detail/99320) |
+| Q4 context | the 10-28 法說 guided Q4 revenue **+1–3% QoQ** / GM ~37–39%; Nov's **+2.33% MoM** lands *inside* that band at the top line, i.e. the AI-optical + LEO-RF demand vector **offset** the handset-PA seasonal trough + 歲末歲修 rather than being swamped by it | [uAnalyze](https://uanalyze.com.tw/articles/9094558736) |
+
+The read: the guided year-end deceleration framing was a *QoQ-growth-rate* statement, not an absolute decline — and the actual Nov print went the strong way inside that band (+2.33% MoM, +29.85% YoY, a near-5-year monthly high). Five straight record-trajectory months now carry the FY2025 "handset-GaAs → optical-datacom + LEO RF" pivot through to year-end, and the mix-shift (infra + optical > half of revenue) continues to *set the floor* under the handset-PA seasonal trough. This is the cleanest sustained-demand signal in the [[synthesis/leo-taiwan-odc-gap|upstream cluster]] that the twin ODC/AI-optical + LEO vector is structural, not a one-quarter spike.
+
+> **Open re-check (as of 2026-12-22):** the **December-2026 monthly print** (~early-Jan-2027) + the **Q4-2026 法說 (late-Jan-2027)** will close the year — watch whether a *sixth* straight record lands or the seasonal trough finally shows in December, and whether Q4 consolidated GM holds the guided 37–39% (i.e. whether the 18-quarter-high margin step-up is durable). *(Nov figure read via search snippets of the TechNews/pocket.tw/winvest pages — finance.technews.tw + winvest.tw are egress-blocked for direct fetch in this session.)*
 
 ## LEO Satellite Positioning
 

@@ -82,6 +82,20 @@ The two previously-egress-blocked single-month cells are now resolved from an un
 
 **Net read on falsifier #5 ([[synthesis/leo-taiwan-odc-gap]]):** still **un-triggered** — the Q3 GM dip is attributed to a *platform-transition air-pocket*, not operator dual-sourcing/price compression, GM is still ~50% (+2.62 pt YoY), and both management and GS model a steep Q4 recovery plus a triple-site expansion. But the 2026-11-08 framing of UMT as "the single sharpest counter, both revenue and margin still climbing" was **too strong**; the honest 2026-11-30 read is "high and YoY-up, but Q3 printed a V3-transition margin dip and the Street cut estimates on transition timing — the thesis now leans on the guided Q4 snap-back landing."
 
+## November print — the Q4 snap-back *begins*, but the GS magnitude now looks hard (verified 2026-12-22)
+
+The 11-30 pass left the thesis "leaning on the guided Q4 snap-back landing" (GS modeled a Q4 ≈NT$1.531 B, +82% QoQ). The November print is the **first hard evidence the rebound is real in direction** — but two months of Q4 actuals now put the *magnitude* GS forecast in doubt:
+
+| Metric | Value | Source |
+|---|---|---|
+| Nov-2026 revenue | **NT$347 M** (NT$3.47 億), **+26.5% MoM / +21.82% YoY** — a sharp rebound off the Oct trough; growth explicitly attributed to **LEO-satellite industry demand** | [winvest 營收快訊 2026-12-06](https://winvest.tw/en/News/Detail/99463) |
+| 11M-2026 cumulative | **NT$3.387 B** (NT$33.87 億), **+58.9% YoY** | winvest |
+| MoM cadence (the air-pocket recovering) | Aug NT$321 M → Sep NT$292 M → Oct NT$275 M (trough) → **Nov NT$347 M (+26.5% MoM)** — the V3-transition dip is turning up | winvest / uAnalyze |
+
+**The direction confirms; the GS magnitude does not (加深探究, numeric):** Nov's **+26.5% MoM** is the clean "the V3 air-pocket is passing" signal the 11-30 pass was waiting for. **But** the Q4 figure GS modeled — **≈NT$1.531 B (+82% QoQ over Q3's NT$842 M)** — now implies, with Oct + Nov actuals in hand (NT$275 M + NT$347 M = **NT$622 M**), a **December of ≈NT$909 M** — roughly **2.6× November** and **far beyond any monthly print in company history** (the prior single-month records sit near NT$320–350 M). So the honest 2026-12-22 read: the **snap-back is real in direction (Nov rebounded hard) but the full GS NT$1.531 B Q4 target looks very difficult** unless December delivers an unprecedented step-change; a Q4 in the ~NT$1.0–1.1 B range (Dec ≈ a fresh monthly record ~NT$400 M) is the more arithmetically plausible landing. Falsifier #5 stays **un-triggered** (the move is cyclical/transition-timing, not price compression — Nov grew MoM *and* YoY on LEO demand), but the cluster should carry the GS Q4 figure as **aspirational, not de-risked**. *(Nov figure read via winvest.tw search snippet — the site is egress-blocked for direct fetch; cross-checked internally: Nov-2025 base NT$285 M × 1.2182 ≈ NT$347 M and Oct NT$275 M × 1.265 ≈ NT$348 M both reconcile the stated YoY/MoM.)*
+
+> **Open re-check (as of 2026-12-22):** the **December-2026 print** (~early-Jan-2027) resolves whether the GS NT$1.531 B Q4 lands or falls short; the **Q4-2026 GM** (法說 ~late-Jan/Feb-2027) resolves whether the H2 "up-to-60%" margin target finally shows after the Q3 dip to 49.93%; and the **triple-site (TW/VN/US) capex** awaits any formal company filing (still 法人-sourced/directional).
+
 ## LEO satellite positioning
 
 Widely reported as having entered the **Starlink** and **Amazon Kuiper** supply chains; among the highest-gross-margin Taiwan LEO upstream component makers. Revenue is now visibly LEO-cyclical — the Q4-2025 / FY-2025 records track the international constellations' deployment cadence, which is the cleanest evidence in the cluster that a Taiwan passive-RF vendor has cleared satellite-grade qualification rather than staying in terrestrial telecom.
