@@ -61,6 +61,7 @@ type: index
 - [[sources/hsieh-xband-leo-transmitter-2020]] — NCTU X-band Zero-IF LEO transmitter thesis: calibration, SEM, BIST, XT-144 subsystem context
 - [[sources/thesis-aesa-modules-zheng-2021]] — Source stub for XT-144 / AESA module thesis context; stabilizes existing backlinks to the full system source
 - [[sources/hybrid-xband-phased-array-icase-2020]] — Source stub for hybrid X-band phased-array design context; stabilizes RF phased-array integration backlinks
+- [[sources/kol-digest-2026-12-13]] — KOL + keyword digest 2026-12-13: 0 KOLs, 11 keywords; Anthropic Dec updates (Duet GA/async tools/crypto policy), NVIDIA Nemotron 4 announced, OpenAI DevDay "dots" agents, Polkadot runtime v2.7.0 + DOT near ATL
 
 ## Entities
 
