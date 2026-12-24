@@ -75,4 +75,4 @@ _KOL list is empty — no channels fetched._
 
 ## Cross-links
 
-[[entities/polkadot]] · [[entities/nemoclaw]] · [[entities/openclaw]] · [[entities/nemotron]] · [[entities/nvidia]] · [[entities/audrey-tang]] · [[concepts/plurality]] · [[concepts/openshell-runtime]] · [[synthesis/agent-runtime-orchestration-six-region]] · [[synthesis/polkadot-2026-jam-tokenomics-six-region]] · [[synthesis/digital-democracy-user-owned-social-six-region]]
+[[entities/polkadot]] · [[concepts/nemoclaw]] · [[concepts/openclaw]] · [[concepts/nemotron]] · [[entities/nvidia]] · [[entities/audrey-tang]] · [[concepts/plurality]] · [[concepts/openshell-runtime]] · [[synthesis/agent-runtime-orchestration-six-region]] · [[synthesis/polkadot-2026-jam-tokenomics-six-region]] · [[synthesis/digital-democracy-user-owned-social-six-region]]
