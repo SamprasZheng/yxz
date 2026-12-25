@@ -13,6 +13,27 @@ This is a living post. It is designed to be continuously updated by automation.
 
 ## Timeline
 
+### 2026-12-25
+
+- Market/Sentiment stance: **neutral** (score 3)
+- Web signals collected: 10
+- Social-search signals collected: 0
+- Updated at: 2026-12-25T02:41:06.015Z
+
+Key web signals:
+- [USD Rips in Q4, Sets Stage for a Volatile 2027 in Equities, Bonds - Forex.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTlQcTkwSGpQZUl0NGczalJSQldXd2FRaWdHMlhpNzh3b0dmSXNoV3ZFczVMQ0xHUjY1S19RNFByclJrYzJGX25DWUJhQ2hSU2VnMkNLXzd4R2h6eWVPczU0YkFDNkJmcDVmcXZOWVQ5Wk0xdGdjYnpwOVVvS0p2S29jWlBWam5sdE83U00wbUlMWTV1d1hfNTJIM2Y5LWZYdTVrMXQ2NHVUR1ZVZFdv?oc=5)
+- [S&P 500 rises 0.26% as traders digest final 2026 US inflation report - PrimeXBT](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWm1uWWt1ZWhYUzd4RGo3RG1HRDNEeS0wS0ZwU09XR3VwZVV6ZnJlX1RrWlZvb2ozVmlidTZ1Uk95YnpJT0s3ZlBhNmVvdDFsdFozekt4aXFlRVgwMFJZSUtsa3UwbDV4N1FnajRicl9nQTFtYnBES1pmeHc3NkhvNWxOMVhDR2t5XzgyQmxicEM4ZUlvQWdDbQ?oc=5)
+- [Stock market outlook this week: seasonality, Fed and AI – Tom Lee - Fundstrat Direct](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT3RwT1ZleG5jOWFWRnZmYWdKQXoyaDJmV19seVUyVktLV0RtLW5lVmpGMXBMd3BHWVl0ME93WEMxalMwYXZld0xhOTN1RUhEZGJ5YVh5UzBIREhndGFsZ0FyVnNqak4yY0ZPSjFoYkdtSVVNbnQ1YUR1N2RzS2VvOFRGWFJkZFE1QVItaXlZSE1WV3lGdUxKdkRUNkRLbng4Y0lDX0RKZ1RaWk9Ha3pJVmtyS1BwaU9LSXB0MmhOU2ZSMV96YmxRWUlYUko2bk1YSEZsSXFOeVBFenc?oc=5)
+- [Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks - BeInCrypto](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4YUtQaG5sZW5keG4tMEpvR1R6V3VWR2R5MDNuRFBaM1JqbEVaU0dDNHgyRkdyZWx1RDhQaVlJVDRmM2puR3I5eHM3YjNCUlAyM05HQ1ZrZ3FxRUxWUnFGTnhQTExUc1pIS2EtaV9VNy1jZVRNa2c?oc=5)
+- [Why U.S. Macroeconomic Data Drives Bitcoin Price in 2026: Inflation, Interest Rates, and Liquidity Impact Explained - Bitcoin Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ1lya1lkRlFlcEJYeHNVUHNQbGtaQ2FIMEJIWFN5UEVPWklnMnNfRDIyeUFiRElnejliX0I5QnhJdTZ3VEhtNUxURjRVOEN2LVlpVVpMM0IzYnZQTjg5UmtYU21tNnJET1Jid0JfUVZucUNlbjNrOUIwTmE2THZ1V1RZeWN1V2xQM0hhcGxRZGJkSjVGZGFmMXhwWGZGSi0zeGVVVEJHckFjMXJVVUFua0xBOXEtbk1yUDBuaDlxVkI2cFFhN2huOEs0Y1haWGVrTlZoX0lmc0hFa2o3SjRkSVNWWVRfam5qVW9r?oc=5)
+- [Market Update (September 2026) - Crypto.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zRTNMRFA5c0tUellsUTRqQks4RlhrZG1hWGVKcTRzY0pkN3Y1bFdhU3hoS2VsVnpGRUg0TWx3Ym00dURWRXYtY0dUMUdxNXhaV3pocjNTUHRxVFNVSmVVc3dxNA?oc=5)
+
+Key social-search signals (X / Threads / Instagram / Facebook via search):
+- [Search this query on DuckDuckGo ((inflation OR fed OR bitcoin OR ethereum OR SP500 OR Nasdaq) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(inflation%20OR%20fed%20OR%20bitcoin%20OR%20ethereum%20OR%20SP500%20OR%20Nasdaq)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
+
+Data quality notes:
+- No social-search signals, fallback to empty set.
+
 ### 2026-12-24
 
 - Market/Sentiment stance: **neutral** (score 2)
@@ -237,27 +258,6 @@ Key web signals:
 - [Why is Ethereum price falling despite BitMine's massive ETH buying spree? - TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcnpBQWtXNUJnaUdkREM0dF9YNF9PaEtqamU1MVBOd2NBWjZYU3dKcEJVY1dUUnRxdDFEb1NwUmhaWHNHb0ZuZUdDUnhYOWZ0Smk3Q2MyZGh2YmM5OVJzdzdfbHNTTHRqeUo3eU1aWmN4cjVJMVBKUXBxVHVwSVZ4eTZrUEt3WTJUUFAwQk5reHZpcllaVHRVSVJYREY3Vk5zbld3ZzdIUXQ1WW5tNW05cnhROG5XN0dYSGtndHkxQmpuaWV0MDJROA?oc=5)
 - [Crypto vs Oil Shock: Can Bitcoin Still Act as a Risk Asset When Brent Tops $100? - Bitcoin Foundation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQV3loeU8yck81VVUzN2dXcnZpd285cU02QzNNY1hmdUUzZFlPSVNTS2dwakVPRHhQR1NjQi1WTkdJR1l2VFJhNnYtYTluN1pEWjNXaG91VlhvTFdHWTlsRlFxN0NRendBZGoycDZPVVNrWkd3YmpmeC1XNHFrby04VFdHZnNVUzRPSzN5Z0xkYkN2YWEzaVA3czgtUXpwVEloMEZjZS1KWTI1T2ZoTC16bkx2OWxZLWVjeWUwLVZn?oc=5)
 - [Bitcoin, Nasdaq investors are celebrating, while U.S. consumers turn gloomy. - CoinDesk](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmUwb205UGFnOC1kMnBRS1EzYUU2Q29taXdVX3k5Mld5VjZvTnpHV3RzSU0zak9nWENuOElGdThTX3VCZjRsVGFmblNJWmpoR3U1TGZieDFkRTV4eFotc0hVczZoYl81WE9yN3ZZYnBybDkteFo4XzJqaTRtSnExRWE2Uzk1d1o5Q0tOSXlpM3RLVlZKNHdnS1NId3R3UUljdGhrdmhUQXFnMzZjbUhVRkRoRGRnSGxmSVE?oc=5)
-
-Key social-search signals (X / Threads / Instagram / Facebook via search):
-- [Search this query on DuckDuckGo ((inflation OR fed OR bitcoin OR ethereum OR SP500 OR Nasdaq) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(inflation%20OR%20fed%20OR%20bitcoin%20OR%20ethereum%20OR%20SP500%20OR%20Nasdaq)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
-
-Data quality notes:
-- No social-search signals, fallback to empty set.
-
-### 2026-12-13
-
-- Market/Sentiment stance: **neutral** (score 0)
-- Web signals collected: 10
-- Social-search signals collected: 0
-- Updated at: 2026-12-13T09:43:21.602Z
-
-Key web signals:
-- [BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5)
-- [Why U.S. Macroeconomic Data Drives Bitcoin Price in 2026: Inflation, Interest Rates, and Liquidity Impact Explained - Bitcoin Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ1lya1lkRlFlcEJYeHNVUHNQbGtaQ2FIMEJIWFN5UEVPWklnMnNfRDIyeUFiRElnejliX0I5QnhJdTZ3VEhtNUxURjRVOEN2LVlpVVpMM0IzYnZQTjg5UmtYU21tNnJET1Jid0JfUVZucUNlbjNrOUIwTmE2THZ1V1RZeWN1V2xQM0hhcGxRZGJkSjVGZGFmMXhwWGZGSi0zeGVVVEJHckFjMXJVVUFua0xBOXEtbk1yUDBuaDlxVkI2cFFhN2huOEs0Y1haWGVrTlZoX0lmc0hFa2o3SjRkSVNWWVRfam5qVW9r?oc=5)
-- [Crypto vs Oil Shock: Can Bitcoin Still Act as a Risk Asset When Brent Tops $100? - Bitcoin Foundation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQV3loeU8yck81VVUzN2dXcnZpd285cU02QzNNY1hmdUUzZFlPSVNTS2dwakVPRHhQR1NjQi1WTkdJR1l2VFJhNnYtYTluN1pEWjNXaG91VlhvTFdHWTlsRlFxN0NRendBZGoycDZPVVNrWkd3YmpmeC1XNHFrby04VFdHZnNVUzRPSzN5Z0xkYkN2YWEzaVA3czgtUXpwVEloMEZjZS1KWTI1T2ZoTC16bkx2OWxZLWVjeWUwLVZn?oc=5)
-- [Bitcoin, Nasdaq investors are celebrating, while U.S. consumers turn gloomy. - CoinDesk](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmUwb205UGFnOC1kMnBRS1EzYUU2Q29taXdVX3k5Mld5VjZvTnpHV3RzSU0zak9nWENuOElGdThTX3VCZjRsVGFmblNJWmpoR3U1TGZieDFkRTV4eFotc0hVczZoYl81WE9yN3ZZYnBybDkteFo4XzJqaTRtSnExRWE2Uzk1d1o5Q0tOSXlpM3RLVlZKNHdnS1NId3R3UUljdGhrdmhUQXFnMzZjbUhVRkRoRGRnSGxmSVE?oc=5)
-- [The BTC price is outperforming Nasdaq, S&P 500 and correlating with gold just when it matters: Crypto Daily - CoinDesk](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOXFVQWY0ZVY5YkEwQ3I4OFBaM0FjMVdHVU9yYy1RYk9UV25wN0F4Vkd0NkJmZkF2QVd3QjJwUDd5NW1QOHVCVjVyNURyMjNRQ0NYLUo5Vy0wMTBJMUZUWWtFZnY5MnRWMmdEYzhmMVJieko3ejAyQ2IteGY2VzhhNzVWZVlRVUplT1lfV1RTbW9ZVDQzNGlCT0Jvb19hb1Y5X2U0WDJsY0t6cnRwajVyVkZSMGJPVHc0OXBpVktBLWxLZ1MtT1VFR2x3?oc=5)
-- [U.S. CPI rose stronger than expected 0.4% in October; core rate rose 0.3% - CoinDesk](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHFNQ2h0OXJRbGQxN2dWLVp5bV96cVdoejZvN0U4WmlWVmw5dTZYbWtraGpleXA1REZtaERNRDE5ODg4TFpQQk0xZjd2bWR6WHptbDBSM3UwbWJxbGVNdm9SbFVoUVFXVFlnQ3V4TFk5RXBLS24yUHExT2FBc2FjM0xYclpZUFZhUFJNTURKUkNPUV90QXJHQkhNLTROd05DNHJsMmttWjVlb1JVZU9zWGdYTQ?oc=5)
 
 Key social-search signals (X / Threads / Instagram / Facebook via search):
 - [Search this query on DuckDuckGo ((inflation OR fed OR bitcoin OR ethereum OR SP500 OR Nasdaq) (site:x.com OR site:threads.net OR site:facebook.com OR site:instagram.com))](https://duckduckgo.com/?q=(inflation%20OR%20fed%20OR%20bitcoin%20OR%20ethereum%20OR%20SP500%20OR%20Nasdaq)%20(site%3Ax.com%20OR%20site%3Athreads.net%20OR%20site%3Afacebook.com%20OR%20site%3Ainstagram.com))
